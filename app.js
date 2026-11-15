@@ -328,8 +328,10 @@ const metricSources={
     price:[{label:"Pantograph — Pandroid starting price",url:"https://pantograph.com/hardware"}]
   },
   "Matic":{
-    price:[{label:"Price source",url:"https://maticrobots.com/product"}],
-    funding:[{label:"Funding source",url:"https://maticrobots.com/company"}]
+    robotsBuilt:[{label:"Matic — 18,000+ robots in homes",url:"https://maticrobots.com/company"}],
+    robotsDeployed:[{label:"Matic — 18,000+ robots in homes",url:"https://maticrobots.com/company"}],
+    price:[{label:"Matic — standard model price",url:"https://maticrobots.com/product"}],
+    funding:[{label:"Matic — $115M total funding",url:"https://maticrobots.com/company"}]
   },
   "Innate":{
     monthsSinceLaunch:[{label:"Deployment start — shipping from Oct 2025",url:"https://store.innate.bot/products/innate-mars-founders-edition"}],
@@ -348,7 +350,7 @@ const metricSources={
     ],
     monthsSinceLaunch:[{label:"Syncere — current shipping schedule",url:"https://syncere.com/product"}],
     price:[{label:"Price source",url:"https://syncere.com/product"}],
-    funding:[{label:"Funding source",url:"https://speedrun.a16z.com/companies/syncere"}]
+    funding:[{label:"Syncere — $11M pre-seed, November 2026",url:"https://syncere.com/newsroom/funding"}]
   },
   "Dyna":{
     robotsBuilt:[{label:"Dyna — generations of working robots",url:"https://www.dyna.co/research/scaling-customer-deployments"}],
@@ -563,12 +565,15 @@ const companies=[
     ]
   },
   {
-    name:"Matic",image:"https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltff1017a5074a159b/698a8a31db2987978c270c9a/matic-best-inventions.jpeg?auto=webp&branch=production&crop=3%3A2&quality=75&width=3840",imageFallback:"https://images.ctfassets.net/6p328xbjc78k/2tpnLBQHnxxFmrSyCYBjoT/ac30c5691329e72db3fc28da164a0584/MATIC-PDP-Hero-01.webp",imageFit:"contain",productUrl:"https://maticrobots.com/product",group:"COMPACT ROBOTS",product:"Matic",
-    robotsBuilt:13000,robotsDeployed:13000,monthsSinceLaunch:24,price:1495,funding:115000000,valuation:645000000,
+    name:"Matic",image:"https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/bltff1017a5074a159b/698a8a31db2987978c270c9a/matic-best-inventions.jpeg?auto=webp&branch=production&crop=3%3A2&quality=75&width=3840",imageFallback:"https://images.ctfassets.net/6p328xbjc78k/2tpnLBQHnxxFmrSyCYBjoT/ac30c5691329e72db3fc28da164a0584/MATIC-PDP-Hero-01.webp",imageFit:"contain",productUrl:"https://maticrobots.com/product",group:"COMPACT ROBOTS",product:"Matic",deployedSince:"2024-11",
+    robotsBuilt:18000,robotsDeployed:18000,monthsSinceLaunch:24,price:1495,funding:115000000,valuation:645000000,
     estimate:{monthsSinceLaunch:true},
+    additionalProducts:[{name:"Matic Serene",price:"$1,695 list price",availability:"Quieter version of Matic with redesigned vacuum stack and 52 dB operating noise; shipping schedule and promotional bundles vary.",url:"https://maticrobots.com/product?model=matic-serene&package=one-matic-one-dock"}],
+    metricNotes:{robotsBuilt:"Matic publicly reports 18,000+ robots in customer homes as of November 2026; at least that many units must have been produced.",robotsDeployed:"Matic company website reports 18,000+ robots in homes. This is a manufacturer-reported lower bound, not an independently audited count.",monthsSinceLaunch:"Automatically calculated from first customer shipments in November 2024 (month precision).",price:"Standard Matic starts at $1,495; the newer Matic Serene is a separate $1,695 configuration."},
     lowerBound:{robotsBuilt:true,robotsDeployed:true},
     sources:[
-      {label:"Matic — 13,000+ robots in homes",url:"https://maticrobots.com/blog/twice-the-intelligence-still-nothing-leaves-your-home"},
+      {label:"Matic — 18,000+ robots in homes and $115M total funding",url:"https://maticrobots.com/company"},
+      {label:"Matic — Serene product / pricing",url:"https://maticrobots.com/product?model=matic-serene&package=one-matic-one-dock"},
       {label:"Matic — $115M total funding",url:"https://maticrobots.com/company"},
       {label:"Matic — $1,495 price",url:"https://maticrobots.com/product"}
     ]
@@ -596,17 +601,18 @@ const companies=[
   },
   {
     name:"Syncere",image:"https://framerusercontent.com/images/9dhrgnMaV3tJyJoLNIIGd3SvFJ4.png?height=2407&width=2995",imageFit:"cover",productUrl:"https://syncere.com/product",group:"HOME SEMI-HUMANOIDS",product:"Lume",
-    robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:1999,funding:500000,valuation:null,
+    robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:1999,funding:11000000,valuation:null,
     estimate:{},
-    lowerBound:{robotsBuilt:true,funding:true},
+    lowerBound:{robotsBuilt:true},
     metricNotes:{
       robotsBuilt:"Syncere has demonstrated working Lume hardware, but does not disclose a production count. 1+ is the minimum rather than guessing from preorder volume.",
       robotsDeployed:"0 confirmed customer deployments. Syncere has reported 1,000+ orders, but orders are not counted as deployments and its current product page lists Batch 2 shipping in Spring 2027.",
-      monthsSinceLaunch:"0 because no customer shipment has been publicly confirmed."
+      monthsSinceLaunch:"0 because no customer shipment has been publicly confirmed.",
+      funding:"Syncere announced an $11 million pre-seed round in November 2026, led by a16z Speedrun with other participating investors."
     },
     sources:[
       {label:"Lume",url:"https://syncere.com/product"},
-      {label:"Syncere — a16z Speedrun",url:"https://speedrun.a16z.com/companies/syncere"}
+      {label:"Syncere — $11M pre-seed announcement, November 2026",url:"https://syncere.com/newsroom/funding"}
     ]
   },
   {
