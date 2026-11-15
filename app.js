@@ -32,6 +32,7 @@ const headquarters={
   "Innate":{city:"San Francisco",region:"CA",source:"https://www.ycombinator.com/companies/innate"},
   "Feather":{city:"San Francisco",region:"CA",source:"https://www.sec.gov/Archives/edgar/data/2128909/000212890926000001/xslFormDX08/primary_doc.xml"},
   "Syncere":{city:"Palo Alto",region:"CA",source:"https://syncere.com/story"},
+  "Mundane":{city:"Palo Alto",region:"CA",source:"https://mundane.co/"},
   "Dyna":{city:"Redwood City",region:"CA",source:"https://www.dyna.co/careers"},
   "Flourish":{city:"San Francisco",region:"CA",source:"https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"},
   "Bracket":{city:"San Francisco",region:"CA",source:"https://www.linkedin.com/company/bracket-bot"},
@@ -61,6 +62,7 @@ const companyBadges={
   "Innate":"I",
   "Feather":"F",
   "Syncere":"S",
+  "Mundane":"M",
   "Dyna":"D",
   "Flourish":"F",
   "Apptronik":"A",
@@ -89,6 +91,7 @@ const companyColors={
   "Innate":"#4700f5",
   "Feather":"#5f6368",
   "Syncere":"#323f35",
+  "Mundane":"#a78314",
   "Dyna":"#45484d",
   "Flourish":"#9faa62",
   "Apptronik":"#7a858f",
@@ -244,6 +247,12 @@ const estimateSources={
 };
 
 const metricSources={
+  "Mundane":{
+    robotsBuilt:[{label:"Mundane — working robot demonstrated at NECA 2026",url:"https://mundane.co/news/neca-2026"}],
+    robotsDeployed:[{label:"Mundane — live demonstrations, no confirmed customer fleet count",url:"https://mundane.co/news/neca-2026"}],
+    monthsSinceLaunch:[{label:"Mundane — product and intended industry applications",url:"https://mundane.co/"}]
+  },
+
   "Menlo Research":{
     robotsBuilt:[{label:"Menlo Research — multiple Asimov robots",url:"https://menlo.ai/research/zero-shot-sim2real-asimov"}],
     robotsDeployed:[{label:"Menlo Research — shipping Asimov to customers",url:"https://menlo.ai/handbook/about"}],
@@ -598,6 +607,32 @@ const companies=[
     sources:[
       {label:"Lume",url:"https://syncere.com/product"},
       {label:"Syncere — a16z Speedrun",url:"https://speedrun.a16z.com/companies/syncere"}
+    ]
+  },
+  {
+    name:"Mundane",
+    image:"https://mundane.co/__l5e/assets-v1/2cc8e496-d88d-438a-a372-8b83e7b0f316/product-robot.webp",
+    imageFallback:"https://mundane.co/__l5e/assets-v1/33189cd2-a538-4bf2-ba79-d732210b9411/neca-booth.webp",
+    imageFit:"contain",
+    productUrl:"https://mundane.co/",
+    group:"INDUSTRIAL SEMI-HUMANOIDS",
+    product:"Teleop Robot",
+    robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:null,funding:null,valuation:null,
+    estimate:{},
+    lowerBound:{robotsBuilt:true},
+    metricNotes:{
+      robotsBuilt:"At least one complete robot is publicly demonstrated at Mundane's October 2026 NECA booth and in November lab tours. The founders say they built six robot generations in 15 months; six generations does not establish six units.",
+      robotsDeployed:"No verified permanent customer-site deployment or outside-customer deliveries as of November 15, 2026. More than 100 tradespeople teleoperated the robot at NECA 2026; trade-show demonstrations are not customer deployments.",
+      monthsSinceLaunch:"No first external customer installation has been verified; demonstration activity does not count as months deployed.",
+      price:"No public unit purchase price or RaaS price disclosed.",
+      funding:"No independently confirmed public amount raised."
+    },
+    sources:[
+      {label:"Mundane — teleoperated skilled-trades robot / official product photograph",url:"https://mundane.co/"},
+      {label:"Mundane — 100+ operators at NECA 2026",url:"https://mundane.co/news/neca-2026"},
+      {label:"Mundane — force-feedback teleoperation technology",url:"https://mundane.co/technology"},
+      {label:"Humanoid Hub — November 2026 facility tour",url:"https://x.com/TheHumanoidHub/status/2121325524568187244"},
+      {label:"Mundane — Palo Alto headquarters",url:"https://www.linkedin.com/company/mundanebot"}
     ]
   },
   {
