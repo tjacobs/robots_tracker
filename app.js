@@ -394,7 +394,7 @@ const companies=[
     robotsBuilt:30,robotsDeployed:25,monthsSinceLaunch:8,price:3999,funding:500000,valuation:null,
     estimate:{robotsBuilt:true,robotsDeployed:true,monthsSinceLaunch:true},
     additionalProducts:[{name:"Isaac 1",price:"$7,999 up-front / $449 per month",availability:"Pre-orders open; first deliveries targeted for fall 2026, with no separately verified shipped units.",url:"https://www.weaverobotics.com/isaac-1"}],
-    metricNotes:{price:"Isaac 0 listed price; Isaac 1 is an additional pre-order product.",monthsSinceLaunch:"Automatically calculated from the February 2026 Isaac 0 shipping month."},
+    metricNotes:{price:"Isaac 0 costs $3,999 up front plus $49/month or $249/month subscription; Isaac 1 is a separate $7,999 pre-order product.",monthsSinceLaunch:"Automatically calculated from the February 2026 Isaac 0 shipping month."},
     sources:[
       {label:"Isaac 0",url:"https://www.weaverobotics.com/isaac-0"},
       {label:"Weave Robotics",url:"https://www.weaverobotics.com/about"}
@@ -424,14 +424,15 @@ const companies=[
     ]
   },
   {
-    name:"Nori",image:"assets/nori.webp",imageFit:"contain",productUrl:"https://www.ycombinator.com/companies/noril1",group:"HOME SEMI-HUMANOIDS",product:"Nori",
+    name:"Nori",image:"assets/nori.webp",imageFit:"contain",productUrl:"https://www.ycombinator.com/companies/noril1",group:"HOME SEMI-HUMANOIDS",product:"NORI A3",
     robotsBuilt:1,robotsDeployed:1,monthsSinceLaunch:1,price:1688,funding:500000,valuation:null,
     estimate:{},
     lowerBound:{robotsBuilt:true},
     metricNotes:{
       robotsBuilt:"Nori confirms its first robot has been deployed but does not disclose total units built. $440K+ in sales is not treated as shipped units, so 1+ is the defensible build lower bound.",
       robotsDeployed:"YC says Nori has deployed its first robot. Nori’s own site says broader shipments are Fall 2026.",
-      monthsSinceLaunch:"Approximately one month since the first publicly disclosed customer deployment."
+      monthsSinceLaunch:"Approximately one month since the first publicly disclosed customer deployment; no exact first-delivery date is available. Nori advertises broader Fall 2026 shipping.",
+      price:"Official NORI A3 site lists $1,688, full price rather than a deposit."
     },
     sources:[{label:"Nori — YC",url:"https://www.ycombinator.com/companies/noril1"},{label:"Nori A3 — shipping status",url:"https://www.norirobotics.com/"}]
   },
@@ -688,20 +689,23 @@ const companies=[
   },
   {
     name:"Apptronik",image:"https://www.automate.org/userAssets/a3/contents/industry-insights/image/Apollo%202%20Wave.jpg",imageFit:"contain",productUrl:"https://apptronik.com/apollo/apollo-2",group:"HUMANOID",product:"Apollo 2",deployedSince:"2026-06-30",
-    robotsBuilt:10,robotsDeployed:1,monthsSinceLaunch:3,price:null,funding:935000000,valuation:null,
+    robotsBuilt:10,robotsDeployed:1,monthsSinceLaunch:3,price:null,funding:935000000,valuation:5500000000,
     estimate:{},
     lowerBound:{robotsBuilt:true,robotsDeployed:true,monthsSinceLaunch:true,funding:true},
+    greaterThan:{valuation:true},
     metricNotes:{
       robotsBuilt:"Apptronik reports operational fleets of Apollo 2 across Robot Park and customer/partner sites; 10+ is shown as a conservative lower bound.",
       robotsDeployed:"Apollo 2 is confirmed active at customer and partner sites including Mercedes-Benz and GXO, but Apptronik does not publish an external unit count; 1+ is shown.",
       monthsSinceLaunch:"Customer-site Apollo 2 fleets were publicly confirmed by June 30, 2026. 3+ months is a conservative public lower bound as of Oct. 12.",
       price:"No public Apollo 2 list price.",
-      funding:"Apptronik says its Series A exceeds $935M and total capital raised is nearly $1B; the tracker uses $935M+ as the disclosed lower bound."
+      funding:"Apptronik says its Series A exceeds $935M and total capital raised is nearly $1B; the tracker uses $935M+ as the disclosed lower bound.",
+      valuation:"Apptronik was valued above $5.5B in its February 2026 financing according to Bloomberg reporting republished by Apptronik; this is a press-reported threshold, not a new November round."
     },
     sources:[
       {label:"Apptronik — Apollo 2 / Robot Park deployments",url:"https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"},
       {label:"Apptronik — Apollo 2",url:"https://apptronik.com/apollo/apollo-2"},
-      {label:"Apptronik — $935M+ Series A",url:"https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"}
+      {label:"Apptronik — $935M+ Series A",url:"https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"},
+      {label:"Apptronik — reported valuation above $5.5B",url:"https://apptronik.com/news-collection/humanoid-maker-apptronik-triples-valuation-to-over-5-5-billion-with-new-funding"}
     ]
   },
   {
@@ -713,11 +717,11 @@ const companies=[
       robotsBuilt:"Menlo documents locomotion policies running on multiple physical units of Asimov 1. Exact total production is not disclosed; 2+ reflects the minimum implied by multiple units.",
       robotsDeployed:"Menlo says it now ships Asimov to customers worldwide, but no exact shipped-unit count is public. 1+ denotes a conservative lower bound.",
       monthsSinceLaunch:"Asimov 1 deliveries have been reported since late summer 2026. 1+ months conservatively counts customer availability by September 2026.",
-      price:"Official $20,000 unassembled DIY kit price. The $499 order charge is a deposit, not the robot price."
+      price:"Menlo lists a $20,000 Asimov 1 DIY kit, $499 order deposit and estimated 20-hour build time. Batch 5 forming as of November 2026."
     },
     sources:[
       {label:"Menlo Research — Asimov 1",url:"https://menlo.ai/asimov-1"},
-      {label:"Menlo Research — official price",url:"https://menlo.ai/order"},
+      {label:"Menlo Research — Batch 5 and official kit price",url:"https://menlo.ai/order"},
       {label:"Menlo Research — shipping to customers",url:"https://menlo.ai/handbook/about"},
       {label:"Menlo Research — multiple physical units",url:"https://menlo.ai/research/zero-shot-sim2real-asimov"},
       {label:"Menlo Research — official robot image and documentation",url:"https://docs.menlo.ai/asimov/1/overview"}
