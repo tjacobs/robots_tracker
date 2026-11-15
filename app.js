@@ -407,7 +407,7 @@ const companies=[
     lowerBound:{robotsBuilt:true},
     metricNotes:{
       robotsBuilt:"Sunday’s November 2025 launch said it had built “dozens of prototypes.” 24+ is the literal minimum implied by dozens; no newer exact build count is public.",
-      robotsDeployed:"Sunday says public deployment begins with its Founding Family beta in late 2026. No confirmed customer-home Memo deployment is counted yet.",
+      robotsDeployed:"Sunday advertises a late-2026 Founding Family beta, but as of November 15 no specific customer-home installation is independently confirmed. The tracker counts 0 confirmed external deployments.",
       monthsSinceLaunch:"0 until a public customer-home beta deployment is confirmed."
     },
     sources:[{label:"Sunday — Series B / beta rollout",url:"https://www.sunday.ai/blog/series-b"},{label:"Sunday — current Memo status",url:"https://www.sunday.ai/"}]
@@ -417,9 +417,9 @@ const companies=[
     robotsBuilt:40,robotsDeployed:40,monthsSinceLaunch:1,price:9499,funding:500000,valuation:null,
     estimate:{robotsBuilt:true,robotsDeployed:true},
     lowerBound:{robotsBuilt:true,robotsDeployed:true,funding:true},
-    metricNotes:{robotsBuilt:"40+ built, based on the latest reported count supplied for this tracker; independent public corroboration is pending.",robotsDeployed:"40+ deployed, based on the latest reported count supplied for this tracker; independent public corroboration is pending.",price:"Current Axol starting price is $9,499 (October 30, 2026); options cost extra."},
+    metricNotes:{robotsBuilt:"40+ built, based on the latest reported count supplied for this tracker; independent public corroboration is pending.",robotsDeployed:"40+ deployed, based on the latest reported count supplied for this tracker; independent public corroboration is pending.",price:"Axol configuration checkout currently lists a $9,499 base price; Almond’s homepage also advertises $9,899, so the manufacturer’s pages disagree. Options and accessories cost extra."},
     sources:[
-      {label:"Almond",url:"https://www.almond.bot/"},
+      {label:"Almond — Axol configurator and $9,499 checkout",url:"https://www.almond.bot/axol"},
       {label:"Almond — YC",url:"https://www.ycombinator.com/companies/almond-2"}
     ]
   },
@@ -470,10 +470,12 @@ const companies=[
   {
     name:"Eden",image:"https://edenrobotics.ai/assets/images/eden-1-1.png",imageFit:"contain",productUrl:"https://edenrobotics.ai/eden-1",group:"INDUSTRIAL SEMI-HUMANOIDS",product:"Eden I",
     robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:null,funding:500000,valuation:null,
-    estimate:{robotsDeployed:true,monthsSinceLaunch:true},
+    estimate:{},
     lowerBound:{robotsBuilt:true,funding:true},
     metricNotes:{
       robotsBuilt:"Eden says the first Eden I was fully designed, manufactured and operational on May 23, 2026; no total built count is disclosed.",
+      robotsDeployed:"No external Eden I customer installation has been independently confirmed as of November 15, 2026, despite the advertised September–November delivery window.",
+      monthsSinceLaunch:"0 confirmed customer deployment months; earliest installation date is not verified.",
       price:"Eden I is offered as robotics-as-a-service at $10/hour rather than a listed purchase price.",
       funding:"YC-backed; $0.5M is the tracked disclosed minimum."
     },
@@ -536,14 +538,14 @@ const companies=[
     ]
   },
   {
-    name:"7X",image:"https://7xr.tech/images/robot-hero.jpg",imageFit:"contain",productUrl:"https://7xr.tech/",group:"HOME SEMI-HUMANOIDS",product:"ALF-1",
+    name:"7X",image:"https://7xr.tech/images/robot-hero.jpg",imageFit:"contain",productUrl:"https://7xr.tech/",group:"HOME SEMI-HUMANOIDS",product:"ALF-1",deployedSince:"2025-12",
     robotsBuilt:12,robotsDeployed:12,monthsSinceLaunch:10,price:1499,funding:null,valuation:null,
     estimate:{robotsBuilt:true,robotsDeployed:true,monthsSinceLaunch:true},
     lowerBound:{robotsBuilt:true},
     metricNotes:{
       robotsBuilt:"12+ built is inferred from the company’s reported 12 ALF-1 sales; individual completed units have not been independently verified. Shown as an estimate.",
       robotsDeployed:"12 deployments estimated from the company’s reported sales; individual customer deliveries are not independently verified.",
-      monthsSinceLaunch:"7X shows a verified buyer from December 2025; about 10 months have elapsed through October 12, 2026.",
+      monthsSinceLaunch:"Estimated age based on earliest reported ALF-1 buyer in December 2025 (month precision). A buyer is not necessarily a verified installed customer; elapsed months are a proxy.",
       price:"Current listed ALF-1 price is $1,499, reduced from $1,999."
     },
     sources:[
@@ -580,14 +582,14 @@ const companies=[
     ]
   },
   {
-    name:"Innate",image:"https://store.innate.bot/cdn/shop/files/isometric.png?v=1756916647",imageFit:"contain",productUrl:"https://www.innate.bot/",group:"COMPACT ROBOTS",product:"MARS",
+    name:"Innate",image:"https://store.innate.bot/cdn/shop/files/isometric.png?v=1756916647",imageFit:"contain",productUrl:"https://www.innate.bot/",group:"COMPACT ROBOTS",product:"MARS",deployedSince:"2025-10",
     robotsBuilt:50,robotsDeployed:40,monthsSinceLaunch:12,price:995,funding:500000,valuation:null,
     estimate:{robotsBuilt:true,robotsDeployed:true},
     lowerBound:{funding:true},
-    metricNotes:{monthsSinceLaunch:"Innate says MARS Batch 1 began shipping in October 2025. That is about 12 months of customer deployment as of October 12, 2026."},
+    metricNotes:{monthsSinceLaunch:"Automatically calculated from October 2025, when MARS Batch 1 began shipping (month precision).",price:"$995 is the Batch 2 list price; the Batch 1 Builders Edition was $1,999. Current store pages indicate batches may be sold out."},
     sources:[
       {label:"Innate",url:"https://www.innate.bot/"},
-      {label:"MARS store",url:"https://store.innate.bot/products/innate-mars-founders-edition"}
+      {label:"MARS Batch 2 — $995 price / availability",url:"https://store.innate.bot/products/innate-mars-builders-edition-batch-2"}
     ]
   },
   {
@@ -666,9 +668,10 @@ const companies=[
     metricNotes:{
       robotsBuilt:"Flourish has demonstrated a working Flourish 1 but has not disclosed how many units are built; 1+ is the minimum.",
       robotsDeployed:"0 customer deployments: the first 50-unit preorder batch was announced September 29 with deliveries beginning in December 2026.",
-      monthsSinceLaunch:"0 until customer deliveries begin."
+      monthsSinceLaunch:"0 confirmed months until external customer deliveries begin.",
+      price:"The first 50 numbered Flourish 1 units are offered for pre-order at $3,555, with deliveries planned for December 2026. Company advertises a refundable deposit; delivery timing has not been verified."
     },
-    sources:[{label:"Flourish 1 launch / December delivery schedule",url:"https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"}]
+    sources:[{label:"Flourish 1 — $3,555 price, first 50 preorders and December delivery target",url:"https://flourish-robots.com/"},{label:"Flourish 1 original product announcement",url:"https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"}]
   },
   {
     name:"Bracket",image:"https://framerusercontent.com/images/AuLtYk95Q0vgmq9Lop5o76RjXQk.png?height=3840&scale-down-to=4096&width=5158",imageFit:"contain",productUrl:"https://bracketbot.com/",group:"INDUSTRIAL SEMI-HUMANOIDS",product:"Bracket Bot",deployedSince:"2025-09",
@@ -709,14 +712,14 @@ const companies=[
     ]
   },
   {
-    name:"Menlo Research",shortName:"Menlo",image:"https://menlo.ai/images/asimov-1-front-1.webp",imageFallback:"https://raw.githubusercontent.com/menloresearch/asimov-1/main/assets/asimov-v1.jpg",imageFit:"contain",productUrl:"https://menlo.ai/asimov-1",group:"HUMANOID",product:"Asimov 1",
+    name:"Menlo Research",shortName:"Menlo",image:"https://menlo.ai/images/asimov-1-front-1.webp",imageFallback:"https://raw.githubusercontent.com/menloresearch/asimov-1/main/assets/asimov-v1.jpg",imageFit:"contain",productUrl:"https://menlo.ai/asimov-1",group:"HUMANOID",product:"Asimov 1",deployedSince:"2026-09",
     robotsBuilt:2,robotsDeployed:1,monthsSinceLaunch:1,price:20000,funding:null,valuation:null,
     estimate:{},
     lowerBound:{robotsBuilt:true,robotsDeployed:true,monthsSinceLaunch:true},
     metricNotes:{
       robotsBuilt:"Menlo documents locomotion policies running on multiple physical units of Asimov 1. Exact total production is not disclosed; 2+ reflects the minimum implied by multiple units.",
       robotsDeployed:"Menlo says it now ships Asimov to customers worldwide, but no exact shipped-unit count is public. 1+ denotes a conservative lower bound.",
-      monthsSinceLaunch:"Asimov 1 deliveries have been reported since late summer 2026. 1+ months conservatively counts customer availability by September 2026.",
+      monthsSinceLaunch:"Automatically calculated since September 2026, a conservative month for confirmed Asimov 1 customer availability.",
       price:"Menlo lists a $20,000 Asimov 1 DIY kit, $499 order deposit and estimated 20-hour build time. Batch 5 forming as of November 2026."
     },
     sources:[
