@@ -129,6 +129,11 @@
       "city": "Palo Alto",
       "region": "CA",
       "source": "https://www.1x.tech/discover/palo-alto-hq"
+    },
+    "Lucen": {
+      "city": "Unverified",
+      "region": "",
+      "source": "https://www.lucenrobotics.com/"
     }
   },
   "companyBadges": {
@@ -157,7 +162,8 @@
     "Menlo Research": "M",
     "Tesla": "T",
     "Figure": "F",
-    "1X": "1X"
+    "1X": "1X",
+    "Lucen": "L"
   },
   "companyColors": {
     "Weave": "#737b66",
@@ -185,7 +191,8 @@
     "Menlo Research": "#e46c21",
     "Tesla": "#e82127",
     "Figure": "#4b5563",
-    "1X": "#5b8cff"
+    "1X": "#5b8cff",
+    "Lucen": "#697e98"
   },
   "estimateReasons": {
     "Weave": {
@@ -1016,6 +1023,20 @@
         {
           "label": "Funding source",
           "url": "https://www.altis.vc/research/company/1x"
+        }
+      ]
+    },
+    "Lucen": {
+      "price": [
+        {
+          "label": "All-in-One advertised price",
+          "url": "https://www.lucenrobotics.com/buy?product=all-in-one"
+        }
+      ],
+      "robotsDeployed": [
+        {
+          "label": "Shipping schedule",
+          "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
         }
       ]
     }
@@ -2099,6 +2120,45 @@
         {
           "label": "1X — NEO factory / planned customer deliveries",
           "url": "https://www.1x.tech/discover/neo-factory"
+        }
+      ]
+    },
+    {
+      "name": "Lucen",
+      "group": "HUMANOID",
+      "product": "All-in-One",
+      "productUrl": "https://www.lucenrobotics.com/buy?product=all-in-one",
+      "robotsBuilt": null,
+      "robotsDeployed": 0,
+      "monthsSinceLaunch": 0,
+      "price": 5999,
+      "funding": null,
+      "valuation": null,
+      "estimate": {},
+      "latestUpdate": {
+        "date": "2026-11-30",
+        "key": "price",
+        "summary": "Added modular robotics platform. All-in-One advertised at $5,999 early bird; US shipments scheduled December 18, 2026.",
+        "url": "https://www.lucenrobotics.com/buy"
+      },
+      "metricNotes": {
+        "robotsBuilt": "No verified production total.",
+        "robotsDeployed": "No confirmed external deliveries found. US shipments are scheduled for December 18, 2026.",
+        "price": "Advertised early-bird All-in-One price; current checkout is JavaScript-rendered. Shipping, taxes and duties excluded.",
+        "funding": "Public funding amount not verified."
+      },
+      "sources": [
+        {
+          "label": "Lucen Robotics — modular robot platform",
+          "url": "https://www.lucenrobotics.com/"
+        },
+        {
+          "label": "Lucen All-in-One — advertised pricing",
+          "url": "https://www.lucenrobotics.com/buy?product=all-in-one"
+        },
+        {
+          "label": "Lucen — current shipping schedule",
+          "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
         }
       ]
     }
