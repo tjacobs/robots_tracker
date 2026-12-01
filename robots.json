@@ -2099,9 +2099,11 @@
       "robotsDeployed": 0,
       "monthsSinceLaunch": 0,
       "price": 5500,
-      "funding": null,
+      "funding": 150000,
       "valuation": null,
-      "estimate": {},
+      "estimate": {
+        "funding": true
+      },
       "latestUpdate": {
         "date": "2026-11-30",
         "key": "price",
@@ -2112,7 +2114,7 @@
         "robotsBuilt": "No verified production total.",
         "robotsDeployed": "No confirmed external deliveries found. US shipments are scheduled for December 18, 2026.",
         "price": "Official advertised price for the dual-arm stand configuration (Humanoid Arm), excluding shipping, tax, cameras and external compute.",
-        "funding": "Public funding amount not verified."
+        "funding": "Founders, Inc. Blueprint II participant, as reported to the tracker. The program advertises $150,000 upfront per team; Lucen's individual investment terms and total funding have not been independently disclosed."
       },
       "sources": [
         {
@@ -2122,6 +2124,10 @@
         {
           "label": "Humanoid Arm — shipping and order details",
           "url": "https://www.lucenrobotics.com/buy?build=humanoid-arm"
+        },
+        {
+          "label": "Founders, Inc. Blueprint II",
+          "url": "https://f.inc/blueprint?xv=2"
         }
       ],
       "headquarters": {
@@ -2147,6 +2153,12 @@
           {
             "label": "Shipping schedule",
             "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Founders, Inc. — Blueprint II investment terms",
+            "url": "https://f.inc/blueprint?xv=2"
           }
         ]
       },
