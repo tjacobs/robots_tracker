@@ -2095,7 +2095,7 @@
       "group": "INDUSTRIAL SEMI-HUMANOIDS",
       "product": "Humanoid Arm",
       "productUrl": "https://www.lucenrobotics.com/buy?build=humanoid-arm",
-      "robotsBuilt": null,
+      "robotsBuilt": 5,
       "robotsDeployed": 0,
       "monthsSinceLaunch": 0,
       "price": 5500,
@@ -2111,7 +2111,7 @@
         "url": "https://www.lucenrobotics.com/"
       },
       "metricNotes": {
-        "robotsBuilt": "No verified production total.",
+        "robotsBuilt": "5+ robots built, per count supplied by the tracker owner; not independently verified.",
         "robotsDeployed": "No confirmed external deliveries found. US shipments are scheduled for December 18, 2026.",
         "price": "Official advertised price for the dual-arm stand configuration (Humanoid Arm), excluding shipping, tax, cameras and external compute.",
         "funding": "Founders, Inc. Blueprint II participant, as reported to the tracker. The program advertises $150,000 upfront per team; Lucen's individual investment terms and total funding have not been independently disclosed."
@@ -2163,7 +2163,10 @@
         ]
       },
       "image": "https://www.lucenrobotics.com/assets/robots/humanoid-arms-hero.webp",
-      "imageFit": "contain"
+      "imageFit": "contain",
+      "lowerBound": {
+        "robotsBuilt": true
+      }
     }
   ]
 }
