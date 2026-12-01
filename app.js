@@ -487,16 +487,19 @@ const companies=[
   },
   {
     name:"Genesis AI",image:"https://www.datocms-assets.com/199265/1781540929-genesis_fullbody_b_fhd_16x9.jpg?auto=format&h=1080&q=75&w=1920",imageFit:"contain",productUrl:"https://www.genesis.ai/",group:"HOME SEMI-HUMANOIDS",product:"Eno",
-    robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:null,funding:105000000,valuation:null,
+    robotsBuilt:1,robotsDeployed:0,monthsSinceLaunch:0,price:null,funding:605000000,valuation:3500000000,
     estimate:{},
     lowerBound:{robotsBuilt:true},
     metricNotes:{
       robotsBuilt:"Genesis unveiled a working Eno in June 2026 but has not disclosed a production count; 1+ is the defensible lower bound.",
       robotsDeployed:"0 confirmed customer deployments counted yet. Genesis says targeted Eno customer deployments are planned by the end of 2026.",
       monthsSinceLaunch:"0 until a customer deployment is publicly confirmed.",
-      price:"No public Eno purchase price has been announced."
+      price:"No public Eno purchase price has been announced.",
+      funding:"$105M seed plus $500M Series A announced November 17, 2026; $3.5B post-money valuation."
     },
+    latestUpdate:{"date":"2026-11-30","key":"funding","summary":"$500M Series A; $605M total disclosed funding; $3.5B post-money valuation.","url":"https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"},
     sources:[
+      {"label":"November update — $500M Series A; $605M total disclosed funding; $3.5B post-money valuation.","url":"https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"},
       {label:"Genesis AI — Eno",url:"https://www.genesis.ai/"},
       {label:"Genesis AI — Eno launch / deployment plan",url:"https://www.prnewswire.com/news-releases/introducing-eno-genesis-ais-first-general-purpose-robot-is-challenging-traditional-humanoid-design-302801103.html"},
       {label:"Genesis AI — LG CNS deployment partnership",url:"https://www.prnewswire.com/news-releases/genesis-ai-and-lg-cns-enter-industry-first-strategic-partnership-to-scale-general-purpose-robotics-across-enterprise-operations-302801102.html"}
@@ -704,7 +707,9 @@ const companies=[
       funding:"Apptronik says its Series A exceeds $935M and total capital raised is nearly $1B; the tracker uses $935M+ as the disclosed lower bound.",
       valuation:"Apptronik was valued above $5.5B in its February 2026 financing according to Bloomberg reporting republished by Apptronik; this is a press-reported threshold, not a new November round."
     },
+    latestUpdate:{"date":"2026-11-30","key":"robotsDeployed","summary":"GXO letter of intent: conditional rollout of up to 1,000 Apollo robots over four years, starting in late 2027; not current deliveries.","url":"https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/"},
     sources:[
+      {"label":"November update — GXO letter of intent: conditional rollout of up to 1,000 Apollo robots over four years, starting in late 2027; not current deliveries.","url":"https://gxo.com/news_article/gxo-apptronik-expand-humanoid-robotics-partnership/"},
       {label:"Apptronik — Apollo 2 / Robot Park deployments",url:"https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"},
       {label:"Apptronik — Apollo 2",url:"https://apptronik.com/apollo/apollo-2"},
       {label:"Apptronik — $935M+ Series A",url:"https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"},
@@ -720,28 +725,32 @@ const companies=[
       robotsBuilt:"Menlo documents locomotion policies running on multiple physical units of Asimov 1. Exact total production is not disclosed; 2+ reflects the minimum implied by multiple units.",
       robotsDeployed:"Menlo says it now ships Asimov to customers worldwide, but no exact shipped-unit count is public. 1+ denotes a conservative lower bound.",
       monthsSinceLaunch:"Automatically calculated since September 2026, a conservative month for confirmed Asimov 1 customer availability.",
-      price:"Menlo lists a $20,000 Asimov 1 DIY kit, $499 order deposit and estimated 20-hour build time. Batch 5 forming as of November 2026."
+      price:"Menlo lists a $20,000 Asimov 1 DIY kit, $499 order deposit and estimated 20-hour build time. Batch 6 advertised on company social channels for end-of-November shipping; the order page still shows Batch 5. Completion not confirmed."
     },
+    latestUpdate:{"date":"2026-11-30","key":"robotsDeployed","summary":"Company social posts advertise Batch 6 shipping by end of November; order page still shows Batch 5. Shipment completion and unit totals unverified.","url":"https://www.teapaw.org/menloresearch"},
     sources:[
+      {"label":"November update — Company social posts advertise Batch 6 shipping by end of November; order page still shows Batch 5. Shipment completion and unit totals unverified.","url":"https://www.teapaw.org/menloresearch"},
       {label:"Menlo Research — Asimov 1",url:"https://menlo.ai/asimov-1"},
-      {label:"Menlo Research — Batch 5 and official kit price",url:"https://menlo.ai/order"},
+      {label:"Menlo Research — Official kit price and order page",url:"https://menlo.ai/order"},
       {label:"Menlo Research — shipping to customers",url:"https://menlo.ai/handbook/about"},
       {label:"Menlo Research — multiple physical units",url:"https://menlo.ai/research/zero-shot-sim2real-asimov"},
       {label:"Menlo Research — official robot image and documentation",url:"https://docs.menlo.ai/asimov/1/overview"}
     ]
   },
   {
-    name:"Boston Dynamics",shortName:"Boston",image:"https://cdn.prod.website-files.com/67e2a642c1cc92a3140c2707/695e2d8a00aac96f8493b4d4_Atlas_Hero.webp",imageFit:"contain",productUrl:"https://bostondynamics.com/products/atlas/",group:"HUMANOID",product:"Atlas",
+    name:"Boston Dynamics",shortName:"Boston",image:"https://cdn.prod.website-files.com/67e2a642c1cc92a3140c2707/695e2d8a00aac96f8493b4d4_Atlas_Hero.webp",imageFit:"contain",productUrl:"https://bostondynamics.com/products/atlas/",group:"HUMANOID",product:"Atlas",deployedSince:"2026-09-21",
     robotsBuilt:2,robotsDeployed:2,monthsSinceLaunch:1,price:null,funding:null,valuation:null,
     estimate:{monthsSinceLaunch:true},
     lowerBound:{robotsBuilt:true,robotsDeployed:true},
     metricNotes:{
       robotsBuilt:"Boston Dynamics says Atlas robots are now in training at Hyundai RMAC and that product-version manufacturing began in 2026. The exact production count is not public, so 2+ is the literal minimum supported by the plural disclosure.",
       robotsDeployed:"Boston Dynamics says Atlas robots are now training inside Hyundai Motor Group’s RMAC in Georgia. The exact count is undisclosed, so 2+ is the conservative minimum.",
-      monthsSinceLaunch:"RMAC opened September 21, 2026 with Atlas robots already training there; this is rounded to about one month as of October 13.",
+      monthsSinceLaunch:"Elapsed time from RMAC opening on September 21, 2026, with Atlas robots already training there.",
       price:"No public Atlas purchase price has been announced."
     },
+    latestUpdate:{"date":"2026-11-30","key":"robotsDeployed","summary":"GlobalFoundries Atlas onsite testing planned for early 2027; current deployed count unchanged.","url":"https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"},
     sources:[
+      {"label":"November update — GlobalFoundries Atlas onsite testing planned for early 2027; current deployed count unchanged.","url":"https://bostondynamics.com/news/boston-dynamics-globalfoundries-expand-robotics-collaboration/"},
       {label:"Boston Dynamics — Atlas",url:"https://bostondynamics.com/products/atlas/"},
       {label:"Boston Dynamics — RMAC Atlas deployment",url:"https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/"},
       {label:"Boston Dynamics — production Atlas launch",url:"https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"}
@@ -832,7 +841,7 @@ function labelFor(c,key=active){
   return out;
 }
 function changeBadgeFor(c,key){
-  return "";
+  return c.latestUpdate?.key===key?'<span class="change-badge">UPDATED</span>':"";
 }
 function detailNoteFor(c,key){
   const notes=[];
@@ -921,11 +930,11 @@ function render(animateFrom=null){
         const hq=headquarters[c.name];
         const place=hq?.city||"Unverified";
         const region=hq?.region||"Headquarters not confirmed";
-        return '<button class="company location-company" data-company="'+c.name+'" style="--company-color:'+color+'"><div class="location-panel"><span class="location-pin" aria-hidden="true">📍</span><span class="location-city">'+place+'</span><span class="location-region">'+region+'</span></div><div class="company-brand"><div class="company-name">'+(c.shortName||c.name)+'</div><div class="product-name">'+(c.product||"&nbsp;")+'</div></div>'+chartImage+'</button>';
+        return '<button class="company location-company" data-company="'+c.name+'" style="--company-color:'+color+'"><div class="location-panel"><span class="location-pin" aria-hidden="true">📍</span><span class="location-city">'+place+'</span><span class="location-region">'+region+'</span></div><div class="company-brand"><div class="company-name">'+(c.shortName||c.name)+'</div>'+(c.latestUpdate?'<span class="company-update">UPDATED</span>':"")+'<div class="product-name">'+(c.product||"&nbsp;")+'</div></div>'+chartImage+'</button>';
       }
       const v=metricValue(c,active),st=statusFor(c),height=scaledHeight(v,rows,group);
       const initial=animateFrom&&animateFrom[c.name]!=null?animateFrom[c.name]+"px":height+"%";
-      return '<button class="company" data-company="'+c.name+'" style="--company-color:'+color+'"><div class="value">'+labelFor(c)+changeBadgeFor(c,active)+'</div><div class="bar-stage"><div class="bar '+st+'" data-target-height="'+height+'" style="height:'+initial+'"></div></div><div class="company-brand"><div class="company-name">'+(c.shortName||c.name)+'</div><div class="product-name">'+(c.product||"&nbsp;")+'</div></div>'+chartImage+'</button>';
+      return '<button class="company" data-company="'+c.name+'" style="--company-color:'+color+'"><div class="value">'+labelFor(c)+'</div><div class="bar-stage"><div class="bar '+st+'" data-target-height="'+height+'" style="height:'+initial+'"></div></div><div class="company-brand"><div class="company-name">'+(c.shortName||c.name)+'</div>'+(c.latestUpdate?'<span class="company-update">UPDATED</span>':"")+'<div class="product-name">'+(c.product||"&nbsp;")+'</div></div>'+chartImage+'</button>';
     }).join("");
     const estimateNote=!locationMode&&rows.some(c=>c.estimate?.[active])?'<div class="group-estimate-note">* estimated</div>':"";
     const barsClass=locationMode?"bars location-bars":"bars";
@@ -948,7 +957,7 @@ function renderDrawer(){
   if(!selected){drawerRoot.innerHTML="";return}
   const color=companyColors[selected.name]||"#d9dee3";
   const hq=headquarters[selected.name];
-  drawerRoot.innerHTML=`<div class="backdrop"></div><aside class="drawer" style="--company-color:${color}"><button class="drawer-close">×</button><div class="drawer-kicker">${selected.group}</div><h2>${selected.name}</h2><p class="drawer-product">${selected.product||"Product not yet recorded"}</p>${selected.image?`<div class="drawer-product-image" style="--image-fit:${selected.imageFit||"cover"}"><img src="${selected.image}" alt="${selected.name} ${selected.product||"robot"}" loading="lazy" data-fallback="${selected.imageFallback||""}" onerror="handleImageError(this)"></div>`:""}${selected.productUrl?`<a class="product-link" href="${selected.productUrl}" target="_blank" rel="noreferrer">View product page <span>↗</span></a>`:""}${selected.additionalProducts?.length?`<div class="additional-products"><div class="source-title">ADDITIONAL PRODUCTS</div>${selected.additionalProducts.map(p=>`<div class="additional-product"><a href="${p.url}" target="_blank" rel="noreferrer">${p.name} ↗</a><strong>${p.price}</strong><small>${p.availability}</small></div>`).join("")}</div>`:""}<div class="detail-grid"><div class="detail-row"><span>HEADQUARTERS</span><strong>${hq?`${hq.city}, ${hq.region}`:"Not verified"}</strong><small>${hq?.source?`<a href="${hq.source}" target="_blank" rel="noreferrer">Headquarters source ↗</a>`:"No reliable headquarters source yet"}</small></div>${metrics.map(m=>`<div class="detail-row"><span>${m.label}</span><strong>${labelFor(selected,m.key)||"Not disclosed"}${changeBadgeFor(selected,m.key)}</strong><small>${detailNoteFor(selected,m.key)}${evidenceFor(selected,m.key)}</small></div>`).join("")}</div><div class="source-block"><div class="source-title">SOURCES</div>${selected.sources?.length?selected.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noreferrer">${s.label}<span>↗</span></a>`).join(""):'<div class="no-source">No verified public source added yet.</div>'}</div></aside>`;
+  drawerRoot.innerHTML=`<div class="backdrop"></div><aside class="drawer" style="--company-color:${color}"><button class="drawer-close">×</button><div class="drawer-kicker">${selected.group}</div><h2>${selected.name}</h2><p class="drawer-product">${selected.product||"Product not yet recorded"}</p>${selected.latestUpdate?`<div class="latest-update"><strong>UPDATED NOV 30, 2026</strong><p>${selected.latestUpdate.summary}</p><a href="${selected.latestUpdate.url}" target="_blank" rel="noreferrer">Source ↗</a></div>`:""}${selected.image?`<div class="drawer-product-image" style="--image-fit:${selected.imageFit||"cover"}"><img src="${selected.image}" alt="${selected.name} ${selected.product||"robot"}" loading="lazy" data-fallback="${selected.imageFallback||""}" onerror="handleImageError(this)"></div>`:""}${selected.productUrl?`<a class="product-link" href="${selected.productUrl}" target="_blank" rel="noreferrer">View product page <span>↗</span></a>`:""}${selected.additionalProducts?.length?`<div class="additional-products"><div class="source-title">ADDITIONAL PRODUCTS</div>${selected.additionalProducts.map(p=>`<div class="additional-product"><a href="${p.url}" target="_blank" rel="noreferrer">${p.name} ↗</a><strong>${p.price}</strong><small>${p.availability}</small></div>`).join("")}</div>`:""}<div class="detail-grid"><div class="detail-row"><span>HEADQUARTERS</span><strong>${hq?`${hq.city}, ${hq.region}`:"Not verified"}</strong><small>${hq?.source?`<a href="${hq.source}" target="_blank" rel="noreferrer">Headquarters source ↗</a>`:"No reliable headquarters source yet"}</small></div>${metrics.map(m=>`<div class="detail-row"><span>${m.label}</span><strong>${labelFor(selected,m.key)||"Not disclosed"}${changeBadgeFor(selected,m.key)}</strong><small>${detailNoteFor(selected,m.key)}${evidenceFor(selected,m.key)}</small></div>`).join("")}</div><div class="source-block"><div class="source-title">SOURCES</div>${selected.sources?.length?selected.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noreferrer">${s.label}<span>↗</span></a>`).join(""):'<div class="no-source">No verified public source added yet.</div>'}</div></aside>`;
   document.querySelector(".drawer-close").onclick=closeDrawer;
   document.querySelector(".backdrop").onclick=closeDrawer;
 }
