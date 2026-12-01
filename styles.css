@@ -185,3 +185,6 @@ h1{margin:0;font-size:clamp(50px,6vw,80px);line-height:.9;letter-spacing:-.065em
 .additional-product small{color:var(--muted);font-size:12px;line-height:1.4}
 
 .company-update{font-size:8px;font-weight:750;color:var(--muted);letter-spacing:.04em;line-height:1.15}.latest-update{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:13px}.latest-update strong{font-size:11px;letter-spacing:.06em}.latest-update p{margin:6px 0}.latest-update a{color:var(--company-color)}
+
+/* Keep Lucen’s full two-word product name visible at every breakpoint. */
+.company[data-company="Lucen"] .product-name{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:normal;max-width:100%;line-height:1.15}
