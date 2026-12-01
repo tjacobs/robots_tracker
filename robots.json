@@ -2125,9 +2125,10 @@
         }
       ],
       "headquarters": {
-        "city": "Unverified",
-        "region": "",
-        "source": "https://www.lucenrobotics.com/"
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "",
+        "note": "Headquarters supplied by tracker owner."
       },
       "badge": "L",
       "color": "#697e98",
