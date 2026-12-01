@@ -1,1046 +1,4 @@
 {
-  "headquarters": {
-    "Weave": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.weaverobotics.com/isaac-0"
-    },
-    "Sunday": {
-      "city": "Redwood City",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/sundayrobotics"
-    },
-    "Almond": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/almondbot"
-    },
-    "Nori": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.norirobotics.com/"
-    },
-    "OS3": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://os3robotics.com/"
-    },
-    "Maven": {
-      "city": "Santa Clara",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/maven-robotics/"
-    },
-    "Eden": {
-      "city": "London",
-      "region": "UK",
-      "source": "https://edenrobotics.ai/eden-robotics"
-    },
-    "Genesis AI": {
-      "city": "San Carlos",
-      "region": "CA",
-      "source": "https://www.genesis.ai/news/press-release-gene-265"
-    },
-    "Hello Robot": {
-      "city": "Martinez",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/hello-robot-inc"
-    },
-    "Kovari": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/kovari-industries/"
-    },
-    "7X": {
-      "city": "Bellevue",
-      "region": "WA",
-      "source": "https://www.linkedin.com/company/7xrobotics"
-    },
-    "Pantograph": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://pantograph.com/"
-    },
-    "Matic": {
-      "city": "Menlo Park",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/maticrobots"
-    },
-    "Innate": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.ycombinator.com/companies/innate"
-    },
-    "Feather": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.sec.gov/Archives/edgar/data/2128909/000212890926000001/xslFormDX08/primary_doc.xml"
-    },
-    "Syncere": {
-      "city": "Palo Alto",
-      "region": "CA",
-      "source": "https://syncere.com/story"
-    },
-    "Mundane": {
-      "city": "Palo Alto",
-      "region": "CA",
-      "source": "https://mundane.co/"
-    },
-    "Dyna": {
-      "city": "Redwood City",
-      "region": "CA",
-      "source": "https://www.dyna.co/careers"
-    },
-    "Flourish": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
-    },
-    "Bracket": {
-      "city": "San Francisco",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/bracket-bot"
-    },
-    "Apptronik": {
-      "city": "Austin",
-      "region": "TX",
-      "source": "https://www.builtinaustin.com/company/apptronik/offices"
-    },
-    "Menlo Research": {
-      "city": "Singapore",
-      "region": "Singapore",
-      "source": "https://sg.linkedin.com/company/menloresearch"
-    },
-    "Boston Dynamics": {
-      "city": "Waltham",
-      "region": "MA",
-      "source": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
-    },
-    "Tesla": {
-      "city": "Austin",
-      "region": "TX",
-      "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
-    },
-    "Figure": {
-      "city": "San Jose",
-      "region": "CA",
-      "source": "https://www.linkedin.com/company/figure-ai"
-    },
-    "1X": {
-      "city": "Palo Alto",
-      "region": "CA",
-      "source": "https://www.1x.tech/discover/palo-alto-hq"
-    },
-    "Lucen": {
-      "city": "Unverified",
-      "region": "",
-      "source": "https://www.lucenrobotics.com/"
-    }
-  },
-  "companyBadges": {
-    "Weave": "W",
-    "Sunday": "S",
-    "Almond": "A",
-    "Nori": "N",
-    "OS3": "O",
-    "Maven": "M",
-    "Eden": "E",
-    "Genesis AI": "G",
-    "Hello Robot": "H",
-    "Kovari": "K",
-    "Bracket": "B",
-    "7X": "7X",
-    "Pantograph": "P",
-    "Matic": "M",
-    "Innate": "I",
-    "Feather": "F",
-    "Syncere": "S",
-    "Mundane": "M",
-    "Dyna": "D",
-    "Flourish": "F",
-    "Apptronik": "A",
-    "Boston Dynamics": "BD",
-    "Menlo Research": "M",
-    "Tesla": "T",
-    "Figure": "F",
-    "1X": "1X",
-    "Lucen": "L"
-  },
-  "companyColors": {
-    "Weave": "#737b66",
-    "Sunday": "#d04a3a",
-    "Almond": "#d7df72",
-    "Nori": "#95bf4a",
-    "OS3": "#7b7168",
-    "Maven": "#9aa62d",
-    "Eden": "#879a82",
-    "Genesis AI": "#6f747a",
-    "Hello Robot": "#6f7f86",
-    "Kovari": "#60656a",
-    "Bracket": "#6f7c86",
-    "7X": "#3b6f8f",
-    "Pantograph": "#606b86",
-    "Matic": "#006859",
-    "Innate": "#4700f5",
-    "Feather": "#5f6368",
-    "Syncere": "#323f35",
-    "Mundane": "#a78314",
-    "Dyna": "#45484d",
-    "Flourish": "#9faa62",
-    "Apptronik": "#7a858f",
-    "Boston Dynamics": "#315b78",
-    "Menlo Research": "#e46c21",
-    "Tesla": "#e82127",
-    "Figure": "#4b5563",
-    "1X": "#5b8cff",
-    "Lucen": "#697e98"
-  },
-  "estimateReasons": {
-    "Weave": {
-      "robotsBuilt": "Isaac 0 began shipping in February 2026. Weave now says it has deployed robots to homes and businesses nearly every week since launch and reports 2,000+ field hours. ~30 built is a conservative estimate that allows for roughly ~25 customer units plus internal, demo and spare hardware.",
-      "robotsDeployed": "Isaac 0 began shipping in February 2026, about 35 weeks before this tracker date. Weave says deployments have occurred nearly every week since launch. ~25 deployed intentionally discounts that cadence rather than assuming one new customer unit every week.",
-      "monthsSinceLaunch": "Weave says Isaac 0 began shipping to San Francisco Bay Area residents in February 2026. About eight months have elapsed from that launch to October 12, 2026."
-    },
-    "Sunday": {},
-    "Almond": {
-      "robotsBuilt": "40+ built is supplied directly to this tracker and has not been independently corroborated. The public source confirms that batches have shipped without providing a unit total.",
-      "robotsDeployed": "40+ deployed is supplied directly to this tracker and has not been independently corroborated. The public source confirms customer shipments but does not give an exact unit total."
-    },
-    "Nori": {},
-    "OS3": {
-      "monthsSinceLaunch": "OS3 demonstrated HALE 1.0 publicly at YC Launch Live in July 2026 and now says the robot is deployed in hospitality. ~3 months uses that July public milestone because the exact first customer deployment date is not disclosed."
-    },
-    "Maven": {
-      "robotsBuilt": "TechCrunch reports Maven has as many as eight robots working 16-hour shifts at customer sites. ~8 built uses that public operating-fleet figure; Maven has not disclosed total units built.",
-      "robotsDeployed": "TechCrunch reports Maven has as many as eight robots working 16-hour shifts at 99%+ uptime. We use ~8 because the wording is an upper-end current deployment figure, not an exact fleet count."
-    },
-    "Eden": {
-      "robotsDeployed": "Eden says Eden I deliveries start Sep–Nov 2026, but we found no confirmed external customer delivery count as of Oct. 12. We therefore show 0* rather than assuming a scheduled delivery has occurred.",
-      "monthsSinceLaunch": "Eden’s public delivery window has started, but without a confirmed external customer delivery date we keep months deployed at 0*."
-    },
-    "Genesis AI": {
-      "robotsBuilt": [
-        {
-          "label": "Genesis — Eno unveiled as working general-purpose robot",
-          "url": "https://www.genesis.ai/"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Genesis — targeted customer deployments planned by end of 2026",
-          "url": "https://www.genesis.ai/"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Genesis — deployment timing",
-          "url": "https://www.genesis.ai/"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Genesis — $105M seed funding",
-          "url": "https://www.genesis.ai/news/press-release-gene-265"
-        }
-      ]
-    },
-    "Hello Robot": {
-      "funding": "An A3/Automate industry profile reports Hello Robot has raised about $7.7M total. We mark the total as approximate because the company does not publish a complete funding history."
-    },
-    "7X": {
-      "monthsSinceLaunch": "7X shows a verified buyer from December 2025. ~10 months uses that earliest customer evidence through October 12, 2026."
-    },
-    "Matic": {
-      "monthsSinceLaunch": "Matic shipped its first customer units in 2024. ~24 months is an approximate elapsed deployment period because the exact start month is not consistently disclosed."
-    },
-    "Innate": {
-      "robotsBuilt": "Innate says its first MARS batch sold out and began shipping. ~50 assumes a small early production batch consistent with a founder-edition launch.",
-      "robotsDeployed": "Innate says MARS units began shipping to customers. ~40 allows for some built units remaining as demos, spares, or internal systems."
-    },
-    "Feather": {
-      "robotsBuilt": "TechCrunch reports Feather has surpassed $1M in revenue while selling the roughly $30K platform in small quantities. Dividing revenue by headline hardware price gives about 33 robot-equivalents; ~35 built is a rough proxy and may overstate or understate actual units if revenue includes different configurations or services.",
-      "robotsDeployed": "TechCrunch confirms Feather robots are already working as restaurant cooks and cleaning science labs, but gives no fleet count. ~30 uses the >$1M revenue signal at a ~$30K unit price and allows for some internal/demo units; it should be treated as a rough estimate.",
-      "monthsSinceLaunch": "TechCrunch says Feather spent roughly the last year field-testing robots and already has robots working in customer environments; the September 2026 funding announcement says the company fulfilled its first order in nine months. ~12 months is a rounded field-deployment age, not a disclosed launch date."
-    },
-    "Syncere": {},
-    "Dyna": {},
-    "Flourish": {},
-    "Tesla": {
-      "robotsBuilt": "No publicly disclosed cumulative built total, so the old 3,000-unit speculative estimate has been removed."
-    },
-    "Apptronik": {
-      "robotsBuilt": [
-        {
-          "label": "Apptronik — operational fleets of Apollo 2",
-          "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Apptronik — Apollo 2 active at customer and partner sites",
-          "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Apptronik — customer-site Apollo 2 fleets confirmed June 30, 2026",
-          "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Apptronik — $935M+ Series A",
-          "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"
-        }
-      ]
-    },
-    "Figure": {
-      "monthsSinceLaunch": "Figure 03 arrived at BMW Group Plant Spartanburg on June 30, 2026. About three months have elapsed to October 12, 2026; earlier Figure 02 deployments are excluded."
-    },
-    "1X": {}
-  },
-  "estimateSources": {
-    "Weave": {
-      "robotsBuilt": [
-        {
-          "label": "Weave — nearly weekly deployments",
-          "url": "https://www.weaverobotics.com/about"
-        },
-        {
-          "label": "Weave — 2,000+ field hours",
-          "url": "https://www.weaverobotics.com/isaac-0"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Weave — deployed nearly every week since launch",
-          "url": "https://www.weaverobotics.com/about"
-        },
-        {
-          "label": "Weave — already in real homes and businesses",
-          "url": "https://www.weaverobotics.com/isaac-0"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Weave — February 2026 shipping start",
-          "url": "https://www.weaverobotics.com/stories/isaac-0-announcement"
-        }
-      ]
-    },
-    "Sunday": {},
-    "Almond": {
-      "robotsBuilt": [
-        {
-          "label": "Almond — first batch shipped",
-          "url": "https://www.linkedin.com/company/almondbot"
-        },
-        {
-          "label": "Almond founder — second batch 50% sold",
-          "url": "https://www.linkedin.com/posts/saba-khalilnaji_a-week-after-this-post-our-second-batch-activity-7488294175562452993-wro8"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Almond — first batch shipped to every customer",
-          "url": "https://www.linkedin.com/company/almondbot"
-        }
-      ]
-    },
-    "Nori": {},
-    "OS3": {
-      "monthsSinceLaunch": [
-        {
-          "label": "OS3 — deployed in hospitality today",
-          "url": "https://os3robotics.com/"
-        },
-        {
-          "label": "YC — HALE 1.0 launch",
-          "url": "https://www.ycombinator.com/companies/os3"
-        }
-      ]
-    },
-    "Maven": {
-      "robotsBuilt": [
-        {
-          "label": "TechCrunch — Maven operating fleet",
-          "url": "https://techcrunch.com/2026/09/10/maven-robotics-wants-to-steal-your-robot-deployment-deal/"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "TechCrunch — up to 8 robots working customer shifts",
-          "url": "https://techcrunch.com/2026/09/10/maven-robotics-wants-to-steal-your-robot-deployment-deal/"
-        }
-      ]
-    },
-    "Eden": {
-      "robotsDeployed": [
-        {
-          "label": "Eden I — Sep–Nov 2026 delivery window",
-          "url": "https://edenrobotics.ai/eden-1"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Eden I — Sep–Nov 2026 delivery window",
-          "url": "https://edenrobotics.ai/eden-1"
-        }
-      ]
-    },
-    "Hello Robot": {
-      "funding": [
-        {
-          "label": "A3 / Automate — about $7.7M raised",
-          "url": "https://www.automate.org/robotics/industry-insights/hello-robot-is-banking-on-building-trust-with-its-home-robot/boa"
-        }
-      ]
-    },
-    "Matic": {
-      "monthsSinceLaunch": [
-        {
-          "label": "Matic disclosure",
-          "url": "https://maticrobots.com/blog/twice-the-intelligence-still-nothing-leaves-your-home"
-        }
-      ]
-    },
-    "Innate": {
-      "robotsBuilt": [
-        {
-          "label": "Innate shipping disclosure",
-          "url": "https://store.innate.bot/products/innate-mars-founders-edition"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Innate shipping disclosure",
-          "url": "https://store.innate.bot/products/innate-mars-founders-edition"
-        }
-      ]
-    },
-    "Feather": {
-      "robotsBuilt": [
-        {
-          "label": "TechCrunch — >$1M revenue, ~$30K robot",
-          "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
-        },
-        {
-          "label": "Feather — $7.6M pre-seed / first order",
-          "url": "https://www.investegate.co.uk/index.php/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "TechCrunch — robots working in restaurants and science labs",
-          "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "TechCrunch — roughly a year of field testing",
-          "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
-        },
-        {
-          "label": "Feather — first order and customer revenue",
-          "url": "https://www.investegate.co.uk/index.php/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
-        }
-      ]
-    },
-    "Syncere": {},
-    "Dyna": {
-      "robotsDeployed": [
-        {
-          "label": "Dyna — scaling customer deployments / Din Tai Fung rollout",
-          "url": "https://www.dyna.co/research/scaling-customer-deployments"
-        },
-        {
-          "label": "PR Newswire — Dyna 2.1 launch and customer deployments",
-          "url": "https://www.prnewswire.com/news-releases/dyna-robotics-launches-dyna-2-1-physical-agent-a-semi-humanoid-robot-that-completes-full-workflows-such-as-a-commercial-laundry-shift-302892411.html"
-        },
-        {
-          "label": "Dyna — Monster Laundry customer deployment",
-          "url": "https://www.dyna.co/news/monster-laundry"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Taku launch / deployment status",
-          "url": "https://www.dyna.co/dyna-2.1"
-        }
-      ]
-    },
-    "Flourish": {},
-    "Tesla": {
-      "robotsBuilt": [
-        {
-          "label": "Tesla Q2 filing — Optimus line installation",
-          "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf"
-        },
-        {
-          "label": "The Information — production ramp reporting",
-          "url": "https://www.theinformation.com/articles/teslas-optimus-hits-snags-hands-suppliers-scale-up-begins"
-        },
-        {
-          "label": "Electrek — summary of production-rate reporting",
-          "url": "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/"
-        }
-      ]
-    },
-    "Figure": {
-      "monthsSinceLaunch": [
-        {
-          "label": "Figure 03 arrives at BMW — Jun. 30, 2026",
-          "url": "https://www.figure.ai/news/f-03-at-bmw"
-        }
-      ]
-    },
-    "1X": {}
-  },
-  "metricSources": {
-    "Mundane": {
-      "robotsBuilt": [
-        {
-          "label": "Mundane — working robot demonstrated at NECA 2026",
-          "url": "https://mundane.co/news/neca-2026"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Mundane — live demonstrations, no confirmed customer fleet count",
-          "url": "https://mundane.co/news/neca-2026"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Mundane — product and intended industry applications",
-          "url": "https://mundane.co/"
-        }
-      ]
-    },
-    "Menlo Research": {
-      "robotsBuilt": [
-        {
-          "label": "Menlo Research — multiple Asimov robots",
-          "url": "https://menlo.ai/research/zero-shot-sim2real-asimov"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Menlo Research — shipping Asimov to customers",
-          "url": "https://menlo.ai/handbook/about"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Menlo Asimov 1 — shipment timing",
-          "url": "https://www.humanoidrobots.systems/menlo/asimov"
-        }
-      ],
-      "price": [
-        {
-          "label": "Menlo Research — $20,000 Asimov 1 kit",
-          "url": "https://menlo.ai/order"
-        }
-      ]
-    },
-    "Weave": {
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://www.weaverobotics.com/isaac-0"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.caplight.com/company/weaverobots"
-        }
-      ]
-    },
-    "Sunday": {
-      "robotsBuilt": [
-        {
-          "label": "Sunday launch — dozens of prototypes",
-          "url": "https://www.techmeme.com/251120/p30"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Sunday — beta deployment starts late 2026",
-          "url": "https://www.sunday.ai/blog/series-b"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Sunday — beta launching late 2026",
-          "url": "https://www.sunday.ai/"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.sunday.ai/blog/series-b"
-        }
-      ]
-    },
-    "Almond": {
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://www.almond.bot/axol"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.ycombinator.com/companies/almond-2"
-        }
-      ]
-    },
-    "Nori": {
-      "robotsBuilt": [
-        {
-          "label": "Nori / YC — first robot deployed",
-          "url": "https://www.ycombinator.com/companies/noril1"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Nori / YC — first robot deployed",
-          "url": "https://www.ycombinator.com/companies/noril1"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Nori / YC — first deployment after launch",
-          "url": "https://www.ycombinator.com/companies/noril1"
-        }
-      ],
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://www.norirobotics.com/"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.ycombinator.com/companies/noril1"
-        }
-      ]
-    },
-    "OS3": {
-      "robotsBuilt": [
-        {
-          "label": "OS3 — HALE hardware",
-          "url": "https://os3robotics.com/tech/"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "OS3 — deployed in hospitality today",
-          "url": "https://os3robotics.com/"
-        }
-      ],
-      "price": [
-        {
-          "label": "OS3 — developer unit pricing",
-          "url": "https://os3robotics.com/partner/"
-        }
-      ],
-      "funding": [
-        {
-          "label": "YC S26 funding tracker",
-          "url": "https://data.robo2u.com/funding"
-        }
-      ]
-    },
-    "Maven": {
-      "funding": [
-        {
-          "label": "Forge — Maven total funding",
-          "url": "https://forgeglobal.com/maven-robotics_stock/"
-        }
-      ]
-    },
-    "Eden": {
-      "robotsBuilt": [
-        {
-          "label": "Eden — first Eden I operational May 23",
-          "url": "https://edenrobotics.ai/about/our-story"
-        }
-      ],
-      "price": [
-        {
-          "label": "Eden I — $10/hour RaaS",
-          "url": "https://edenrobotics.ai/eden-1"
-        }
-      ],
-      "funding": [
-        {
-          "label": "YC / robotics funding tracker",
-          "url": "https://data.robo2u.com/funding"
-        }
-      ]
-    },
-    "Hello Robot": {
-      "robotsBuilt": [
-        {
-          "label": "Hello Robot — Stretch 4 ready to ship",
-          "url": "https://hello-robot.com/purchase/"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Hello Robot — Stretch 4 availability",
-          "url": "https://hello-robot.com/purchase/"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Hello Robot — Stretch 4 launch / availability",
-          "url": "https://hello-robot.com/stretch-4/"
-        }
-      ],
-      "price": [
-        {
-          "label": "Hello Robot — Stretch 4 price",
-          "url": "https://hello-robot.com/purchase/"
-        }
-      ]
-    },
-    "Kovari": {
-      "robotsBuilt": [
-        {
-          "label": "Kovari — fleet field readiness",
-          "url": "https://www.linkedin.com/jobs/view/fabrication-technician-at-kovari-4459725868"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Kovari — deployed units in customer environments",
-          "url": "https://www.linkedin.com/jobs/view/fabrication-technician-at-kovari-4459725868"
-        },
-        {
-          "label": "Kovari — operators running robots across customer sites",
-          "url": "https://builtin.com/job/robot-operations-manager/11387960"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Kovari — live customer-site deployments",
-          "url": "https://builtin.com/job/robot-operations-manager/11387960"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Kovari — over $6M raised",
-          "url": "https://builtin.com/job/robot-operations-manager/11387960"
-        }
-      ]
-    },
-    "7X": {
-      "robotsBuilt": [
-        {
-          "label": "7X — 12 units sold",
-          "url": "https://7xr.tech/"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "7X — 12 units sold",
-          "url": "https://7xr.tech/"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "7X — verified customer evidence",
-          "url": "https://7xr.tech/"
-        }
-      ],
-      "price": [
-        {
-          "label": "7X — ALF-1 price",
-          "url": "https://7xr.tech/"
-        }
-      ]
-    },
-    "Bracket": {
-      "robotsBuilt": [
-        {
-          "label": "Bracket Bot hackathon — 40 teams, one robot each",
-          "url": "https://luma.com/cisohvoj"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Bracket Bot hackathon — 10 winning teams took robots home",
-          "url": "https://luma.com/cisohvoj"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Hack the North 2025 — Bracket Bot used externally",
-          "url": "https://devpost.com/software/jedi-clanker"
-        }
-      ],
-      "price": [
-        {
-          "label": "Bracket hackathon — $400 prize value, not retail price",
-          "url": "https://luma.com/cisohvoj"
-        }
-      ]
-    },
-    "Pantograph": {
-      "robotsBuilt": [
-        {
-          "label": "Pantograph — Pandroid hardware prototypes",
-          "url": "https://pantograph.com/hardware"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Pantograph — Pandroid hardware",
-          "url": "https://pantograph.com/hardware"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Pantograph — Pandroid hardware",
-          "url": "https://pantograph.com/hardware"
-        }
-      ],
-      "price": [
-        {
-          "label": "Pantograph — Pandroid starting price",
-          "url": "https://pantograph.com/hardware"
-        }
-      ]
-    },
-    "Matic": {
-      "robotsBuilt": [
-        {
-          "label": "Matic — 18,000+ robots in homes",
-          "url": "https://maticrobots.com/company"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Matic — 18,000+ robots in homes",
-          "url": "https://maticrobots.com/company"
-        }
-      ],
-      "price": [
-        {
-          "label": "Matic — standard model price",
-          "url": "https://maticrobots.com/product"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Matic — $115M total funding",
-          "url": "https://maticrobots.com/company"
-        }
-      ]
-    },
-    "Innate": {
-      "monthsSinceLaunch": [
-        {
-          "label": "Deployment start — shipping from Oct 2025",
-          "url": "https://store.innate.bot/products/innate-mars-founders-edition"
-        }
-      ],
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://store.innate.bot/products/innate-mars-founders-edition"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.innate.bot/"
-        }
-      ]
-    },
-    "Feather": {
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://feather.dev/technology"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.investegate.co.uk/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
-        }
-      ]
-    },
-    "Syncere": {
-      "robotsBuilt": [
-        {
-          "label": "Syncere — working Lume product / preorder page",
-          "url": "https://syncere.com/product"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Syncere — Batch 2 now shipping Spring 2027",
-          "url": "https://syncere.com/product"
-        },
-        {
-          "label": "Washington Post — 1,000+ orders are orders, not deployments",
-          "url": "https://www.washingtonpost.com/opinions/interactive/2026/06/08/this-ai-robot-promises-fold-your-laundry-would-you-buy-it/"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Syncere — current shipping schedule",
-          "url": "https://syncere.com/product"
-        }
-      ],
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://syncere.com/product"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Syncere — $11M pre-seed, November 2026",
-          "url": "https://syncere.com/newsroom/funding"
-        }
-      ]
-    },
-    "Dyna": {
-      "robotsBuilt": [
-        {
-          "label": "Dyna — generations of working robots",
-          "url": "https://www.dyna.co/research/scaling-customer-deployments"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Dyna — customer deployments across generations",
-          "url": "https://www.dyna.co/research/scaling-customer-deployments"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.caplight.com/company/dyna-robotics"
-        }
-      ]
-    },
-    "Flourish": {
-      "robotsBuilt": [
-        {
-          "label": "Flourish 1 launch / working product",
-          "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Flourish — deliveries begin December 2026",
-          "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "Flourish — deliveries begin December 2026",
-          "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
-        }
-      ],
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
-        }
-      ]
-    },
-    "Figure": {
-      "robotsBuilt": [
-        {
-          "label": "Figure — 350+ Figure 03 units by Apr. 29",
-          "url": "https://www.figure.ai/news/ramping-figure-03-production"
-        },
-        {
-          "label": "1,000th Figure 03 production milestone",
-          "url": "https://korthosrobotics.com/ecosystem/product/figure-03/operations"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Figure 03 at BMW — confirmed external site",
-          "url": "https://www.figure.ai/news/f-03-at-bmw"
-        },
-        {
-          "label": "Figure / Catalyst commercial deployment agreement",
-          "url": "https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Figure — $1B+ Series C and $39B valuation",
-          "url": "https://www.figure.ai/news/series-c"
-        },
-        {
-          "label": "Figure and Nscale strategic investment (amount not disclosed)",
-          "url": "https://www.figure.ai/news/figure-and-nscale-sign-strategic-partnership"
-        }
-      ]
-    },
-    "1X": {
-      "robotsDeployed": [
-        {
-          "label": "1X — NEO Beta home R&D deployment",
-          "url": "https://www.1x.tech/discover/announcement-1x-unveils-neo-beta-a-humanoid-robot-for-the-home"
-        },
-        {
-          "label": "1X — NEO factory / planned customer deliveries",
-          "url": "https://www.1x.tech/discover/neo-factory"
-        }
-      ],
-      "robotsBuilt": [
-        {
-          "label": "1X NEO factory / production status",
-          "url": "https://www.1x.tech/discover/neo-factory"
-        }
-      ],
-      "monthsSinceLaunch": [
-        {
-          "label": "1X NEO rollout timeline",
-          "url": "https://www.1x.tech/about"
-        }
-      ],
-      "price": [
-        {
-          "label": "Price source",
-          "url": "https://www.1x.tech/order"
-        }
-      ],
-      "funding": [
-        {
-          "label": "Funding source",
-          "url": "https://www.altis.vc/research/company/1x"
-        }
-      ]
-    },
-    "Lucen": {
-      "price": [
-        {
-          "label": "All-in-One advertised price",
-          "url": "https://www.lucenrobotics.com/buy?product=all-in-one"
-        }
-      ],
-      "robotsDeployed": [
-        {
-          "label": "Shipping schedule",
-          "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
-        }
-      ]
-    }
-  },
   "companies": [
     {
       "name": "Weave",
@@ -1082,7 +40,61 @@
           "label": "Weave Robotics",
           "url": "https://www.weaverobotics.com/about"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.weaverobotics.com/isaac-0"
+      },
+      "badge": "W",
+      "color": "#737b66",
+      "estimateReasons": {
+        "robotsBuilt": "Isaac 0 began shipping in February 2026. Weave now says it has deployed robots to homes and businesses nearly every week since launch and reports 2,000+ field hours. ~30 built is a conservative estimate that allows for roughly ~25 customer units plus internal, demo and spare hardware.",
+        "robotsDeployed": "Isaac 0 began shipping in February 2026, about 35 weeks before this tracker date. Weave says deployments have occurred nearly every week since launch. ~25 deployed intentionally discounts that cadence rather than assuming one new customer unit every week.",
+        "monthsSinceLaunch": "Weave says Isaac 0 began shipping to San Francisco Bay Area residents in February 2026. About eight months have elapsed from that launch to October 12, 2026."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "Weave — nearly weekly deployments",
+            "url": "https://www.weaverobotics.com/about"
+          },
+          {
+            "label": "Weave — 2,000+ field hours",
+            "url": "https://www.weaverobotics.com/isaac-0"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Weave — deployed nearly every week since launch",
+            "url": "https://www.weaverobotics.com/about"
+          },
+          {
+            "label": "Weave — already in real homes and businesses",
+            "url": "https://www.weaverobotics.com/isaac-0"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Weave — February 2026 shipping start",
+            "url": "https://www.weaverobotics.com/stories/isaac-0-announcement"
+          }
+        ]
+      },
+      "metricSources": {
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://www.weaverobotics.com/isaac-0"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.caplight.com/company/weaverobots"
+          }
+        ]
+      }
     },
     {
       "name": "Sunday",
@@ -1115,7 +127,42 @@
           "label": "Sunday — current Memo status",
           "url": "https://www.sunday.ai/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Redwood City",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/sundayrobotics"
+      },
+      "badge": "S",
+      "color": "#d04a3a",
+      "estimateReasons": {},
+      "estimateSources": {},
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Sunday launch — dozens of prototypes",
+            "url": "https://www.techmeme.com/251120/p30"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Sunday — beta deployment starts late 2026",
+            "url": "https://www.sunday.ai/blog/series-b"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Sunday — beta launching late 2026",
+            "url": "https://www.sunday.ai/"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.sunday.ai/blog/series-b"
+          }
+        ]
+      }
     },
     {
       "name": "Almond",
@@ -1154,7 +201,50 @@
           "label": "Almond — YC",
           "url": "https://www.ycombinator.com/companies/almond-2"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/almondbot"
+      },
+      "badge": "A",
+      "color": "#d7df72",
+      "estimateReasons": {
+        "robotsBuilt": "40+ built is supplied directly to this tracker and has not been independently corroborated. The public source confirms that batches have shipped without providing a unit total.",
+        "robotsDeployed": "40+ deployed is supplied directly to this tracker and has not been independently corroborated. The public source confirms customer shipments but does not give an exact unit total."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "Almond — first batch shipped",
+            "url": "https://www.linkedin.com/company/almondbot"
+          },
+          {
+            "label": "Almond founder — second batch 50% sold",
+            "url": "https://www.linkedin.com/posts/saba-khalilnaji_a-week-after-this-post-our-second-batch-activity-7488294175562452993-wro8"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Almond — first batch shipped to every customer",
+            "url": "https://www.linkedin.com/company/almondbot"
+          }
+        ]
+      },
+      "metricSources": {
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://www.almond.bot/axol"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.ycombinator.com/companies/almond-2"
+          }
+        ]
+      }
     },
     {
       "name": "Nori",
@@ -1188,7 +278,48 @@
           "label": "Nori A3 — shipping status",
           "url": "https://www.norirobotics.com/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.norirobotics.com/"
+      },
+      "badge": "N",
+      "color": "#95bf4a",
+      "estimateReasons": {},
+      "estimateSources": {},
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Nori / YC — first robot deployed",
+            "url": "https://www.ycombinator.com/companies/noril1"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Nori / YC — first robot deployed",
+            "url": "https://www.ycombinator.com/companies/noril1"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Nori / YC — first deployment after launch",
+            "url": "https://www.ycombinator.com/companies/noril1"
+          }
+        ],
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://www.norirobotics.com/"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.ycombinator.com/companies/noril1"
+          }
+        ]
+      }
     },
     {
       "name": "OS3",
@@ -1230,7 +361,55 @@
           "label": "OS3 — Y Combinator",
           "url": "https://www.ycombinator.com/companies/os3"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://os3robotics.com/"
+      },
+      "badge": "O",
+      "color": "#7b7168",
+      "estimateReasons": {
+        "monthsSinceLaunch": "OS3 demonstrated HALE 1.0 publicly at YC Launch Live in July 2026 and now says the robot is deployed in hospitality. ~3 months uses that July public milestone because the exact first customer deployment date is not disclosed."
+      },
+      "estimateSources": {
+        "monthsSinceLaunch": [
+          {
+            "label": "OS3 — deployed in hospitality today",
+            "url": "https://os3robotics.com/"
+          },
+          {
+            "label": "YC — HALE 1.0 launch",
+            "url": "https://www.ycombinator.com/companies/os3"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "OS3 — HALE hardware",
+            "url": "https://os3robotics.com/tech/"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "OS3 — deployed in hospitality today",
+            "url": "https://os3robotics.com/"
+          }
+        ],
+        "price": [
+          {
+            "label": "OS3 — developer unit pricing",
+            "url": "https://os3robotics.com/partner/"
+          }
+        ],
+        "funding": [
+          {
+            "label": "YC S26 funding tracker",
+            "url": "https://data.robo2u.com/funding"
+          }
+        ]
+      }
     },
     {
       "name": "Maven",
@@ -1266,7 +445,40 @@
           "label": "Forge — funding history",
           "url": "https://forgeglobal.com/maven-robotics_stock/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Santa Clara",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/maven-robotics/"
+      },
+      "badge": "M",
+      "color": "#9aa62d",
+      "estimateReasons": {
+        "robotsBuilt": "TechCrunch reports Maven has as many as eight robots working 16-hour shifts at customer sites. ~8 built uses that public operating-fleet figure; Maven has not disclosed total units built.",
+        "robotsDeployed": "TechCrunch reports Maven has as many as eight robots working 16-hour shifts at 99%+ uptime. We use ~8 because the wording is an upper-end current deployment figure, not an exact fleet count."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "TechCrunch — Maven operating fleet",
+            "url": "https://techcrunch.com/2026/09/10/maven-robotics-wants-to-steal-your-robot-deployment-deal/"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "TechCrunch — up to 8 robots working customer shifts",
+            "url": "https://techcrunch.com/2026/09/10/maven-robotics-wants-to-steal-your-robot-deployment-deal/"
+          }
+        ]
+      },
+      "metricSources": {
+        "funding": [
+          {
+            "label": "Forge — Maven total funding",
+            "url": "https://forgeglobal.com/maven-robotics_stock/"
+          }
+        ]
+      }
     },
     {
       "name": "Eden",
@@ -1306,7 +518,52 @@
           "label": "Eden — Y Combinator",
           "url": "https://www.ycombinator.com/companies/eden-robotics"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "London",
+        "region": "UK",
+        "source": "https://edenrobotics.ai/eden-robotics"
+      },
+      "badge": "E",
+      "color": "#879a82",
+      "estimateReasons": {
+        "robotsDeployed": "Eden says Eden I deliveries start Sep–Nov 2026, but we found no confirmed external customer delivery count as of Oct. 12. We therefore show 0* rather than assuming a scheduled delivery has occurred.",
+        "monthsSinceLaunch": "Eden’s public delivery window has started, but without a confirmed external customer delivery date we keep months deployed at 0*."
+      },
+      "estimateSources": {
+        "robotsDeployed": [
+          {
+            "label": "Eden I — Sep–Nov 2026 delivery window",
+            "url": "https://edenrobotics.ai/eden-1"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Eden I — Sep–Nov 2026 delivery window",
+            "url": "https://edenrobotics.ai/eden-1"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Eden — first Eden I operational May 23",
+            "url": "https://edenrobotics.ai/about/our-story"
+          }
+        ],
+        "price": [
+          {
+            "label": "Eden I — $10/hour RaaS",
+            "url": "https://edenrobotics.ai/eden-1"
+          }
+        ],
+        "funding": [
+          {
+            "label": "YC / robotics funding tracker",
+            "url": "https://data.robo2u.com/funding"
+          }
+        ]
+      }
     },
     {
       "name": "Genesis AI",
@@ -1355,7 +612,40 @@
           "label": "Genesis AI — LG CNS deployment partnership",
           "url": "https://www.prnewswire.com/news-releases/genesis-ai-and-lg-cns-enter-industry-first-strategic-partnership-to-scale-general-purpose-robotics-across-enterprise-operations-302801102.html"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Carlos",
+        "region": "CA",
+        "source": "https://www.genesis.ai/news/press-release-gene-265"
+      },
+      "badge": "G",
+      "color": "#6f747a",
+      "estimateReasons": {
+        "robotsBuilt": [
+          {
+            "label": "Genesis — Eno unveiled as working general-purpose robot",
+            "url": "https://www.genesis.ai/"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Genesis — targeted customer deployments planned by end of 2026",
+            "url": "https://www.genesis.ai/"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Genesis — deployment timing",
+            "url": "https://www.genesis.ai/"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Genesis — $105M seed funding",
+            "url": "https://www.genesis.ai/news/press-release-gene-265"
+          }
+        ]
+      }
     },
     {
       "name": "Hello Robot",
@@ -1400,7 +690,51 @@
           "label": "A3 / Automate — funding profile",
           "url": "https://www.automate.org/robotics/industry-insights/hello-robot-is-banking-on-building-trust-with-its-home-robot/boa"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Martinez",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/hello-robot-inc"
+      },
+      "badge": "H",
+      "color": "#6f7f86",
+      "estimateReasons": {
+        "funding": "An A3/Automate industry profile reports Hello Robot has raised about $7.7M total. We mark the total as approximate because the company does not publish a complete funding history."
+      },
+      "estimateSources": {
+        "funding": [
+          {
+            "label": "A3 / Automate — about $7.7M raised",
+            "url": "https://www.automate.org/robotics/industry-insights/hello-robot-is-banking-on-building-trust-with-its-home-robot/boa"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Hello Robot — Stretch 4 ready to ship",
+            "url": "https://hello-robot.com/purchase/"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Hello Robot — Stretch 4 availability",
+            "url": "https://hello-robot.com/purchase/"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Hello Robot — Stretch 4 launch / availability",
+            "url": "https://hello-robot.com/stretch-4/"
+          }
+        ],
+        "price": [
+          {
+            "label": "Hello Robot — Stretch 4 price",
+            "url": "https://hello-robot.com/purchase/"
+          }
+        ]
+      }
     },
     {
       "name": "Kovari",
@@ -1444,7 +778,44 @@
           "label": "Kovari — $6M+ funding disclosure",
           "url": "https://www.linkedin.com/jobs/view/robot-operator-at-kovari-4402180653"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/kovari-industries/"
+      },
+      "badge": "K",
+      "color": "#60656a",
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Kovari — fleet field readiness",
+            "url": "https://www.linkedin.com/jobs/view/fabrication-technician-at-kovari-4459725868"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Kovari — deployed units in customer environments",
+            "url": "https://www.linkedin.com/jobs/view/fabrication-technician-at-kovari-4459725868"
+          },
+          {
+            "label": "Kovari — operators running robots across customer sites",
+            "url": "https://builtin.com/job/robot-operations-manager/11387960"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Kovari — live customer-site deployments",
+            "url": "https://builtin.com/job/robot-operations-manager/11387960"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Kovari — over $6M raised",
+            "url": "https://builtin.com/job/robot-operations-manager/11387960"
+          }
+        ]
+      }
     },
     {
       "name": "7X",
@@ -1479,7 +850,43 @@
           "label": "7X — ALF-1 / 12 units sold / price",
           "url": "https://7xr.tech/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Bellevue",
+        "region": "WA",
+        "source": "https://www.linkedin.com/company/7xrobotics"
+      },
+      "badge": "7X",
+      "color": "#3b6f8f",
+      "estimateReasons": {
+        "monthsSinceLaunch": "7X shows a verified buyer from December 2025. ~10 months uses that earliest customer evidence through October 12, 2026."
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "7X — 12 units sold",
+            "url": "https://7xr.tech/"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "7X — 12 units sold",
+            "url": "https://7xr.tech/"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "7X — verified customer evidence",
+            "url": "https://7xr.tech/"
+          }
+        ],
+        "price": [
+          {
+            "label": "7X — ALF-1 price",
+            "url": "https://7xr.tech/"
+          }
+        ]
+      }
     },
     {
       "name": "Pantograph",
@@ -1513,7 +920,40 @@
           "label": "Pantograph — company and research",
           "url": "https://pantograph.com/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://pantograph.com/"
+      },
+      "badge": "P",
+      "color": "#606b86",
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Pantograph — Pandroid hardware prototypes",
+            "url": "https://pantograph.com/hardware"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Pantograph — Pandroid hardware",
+            "url": "https://pantograph.com/hardware"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Pantograph — Pandroid hardware",
+            "url": "https://pantograph.com/hardware"
+          }
+        ],
+        "price": [
+          {
+            "label": "Pantograph — Pandroid starting price",
+            "url": "https://pantograph.com/hardware"
+          }
+        ]
+      }
     },
     {
       "name": "Matic",
@@ -1568,7 +1008,51 @@
           "label": "Matic — $1,495 price",
           "url": "https://maticrobots.com/product"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Menlo Park",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/maticrobots"
+      },
+      "badge": "M",
+      "color": "#006859",
+      "estimateReasons": {
+        "monthsSinceLaunch": "Matic shipped its first customer units in 2024. ~24 months is an approximate elapsed deployment period because the exact start month is not consistently disclosed."
+      },
+      "estimateSources": {
+        "monthsSinceLaunch": [
+          {
+            "label": "Matic disclosure",
+            "url": "https://maticrobots.com/blog/twice-the-intelligence-still-nothing-leaves-your-home"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Matic — 18,000+ robots in homes",
+            "url": "https://maticrobots.com/company"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Matic — 18,000+ robots in homes",
+            "url": "https://maticrobots.com/company"
+          }
+        ],
+        "price": [
+          {
+            "label": "Matic — standard model price",
+            "url": "https://maticrobots.com/product"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Matic — $115M total funding",
+            "url": "https://maticrobots.com/company"
+          }
+        ]
+      }
     },
     {
       "name": "Innate",
@@ -1604,7 +1088,52 @@
           "label": "MARS Batch 2 — $995 price / availability",
           "url": "https://store.innate.bot/products/innate-mars-builders-edition-batch-2"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.ycombinator.com/companies/innate"
+      },
+      "badge": "I",
+      "color": "#4700f5",
+      "estimateReasons": {
+        "robotsBuilt": "Innate says its first MARS batch sold out and began shipping. ~50 assumes a small early production batch consistent with a founder-edition launch.",
+        "robotsDeployed": "Innate says MARS units began shipping to customers. ~40 allows for some built units remaining as demos, spares, or internal systems."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "Innate shipping disclosure",
+            "url": "https://store.innate.bot/products/innate-mars-founders-edition"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Innate shipping disclosure",
+            "url": "https://store.innate.bot/products/innate-mars-founders-edition"
+          }
+        ]
+      },
+      "metricSources": {
+        "monthsSinceLaunch": [
+          {
+            "label": "Deployment start — shipping from Oct 2025",
+            "url": "https://store.innate.bot/products/innate-mars-founders-edition"
+          }
+        ],
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://store.innate.bot/products/innate-mars-founders-edition"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.innate.bot/"
+          }
+        ]
+      }
     },
     {
       "name": "Feather",
@@ -1636,7 +1165,61 @@
           "label": "Feather technology",
           "url": "https://feather.dev/technology"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.sec.gov/Archives/edgar/data/2128909/000212890926000001/xslFormDX08/primary_doc.xml"
+      },
+      "badge": "F",
+      "color": "#5f6368",
+      "estimateReasons": {
+        "robotsBuilt": "TechCrunch reports Feather has surpassed $1M in revenue while selling the roughly $30K platform in small quantities. Dividing revenue by headline hardware price gives about 33 robot-equivalents; ~35 built is a rough proxy and may overstate or understate actual units if revenue includes different configurations or services.",
+        "robotsDeployed": "TechCrunch confirms Feather robots are already working as restaurant cooks and cleaning science labs, but gives no fleet count. ~30 uses the >$1M revenue signal at a ~$30K unit price and allows for some internal/demo units; it should be treated as a rough estimate.",
+        "monthsSinceLaunch": "TechCrunch says Feather spent roughly the last year field-testing robots and already has robots working in customer environments; the September 2026 funding announcement says the company fulfilled its first order in nine months. ~12 months is a rounded field-deployment age, not a disclosed launch date."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "TechCrunch — >$1M revenue, ~$30K robot",
+            "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
+          },
+          {
+            "label": "Feather — $7.6M pre-seed / first order",
+            "url": "https://www.investegate.co.uk/index.php/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "TechCrunch — robots working in restaurants and science labs",
+            "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "TechCrunch — roughly a year of field testing",
+            "url": "https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/"
+          },
+          {
+            "label": "Feather — first order and customer revenue",
+            "url": "https://www.investegate.co.uk/index.php/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
+          }
+        ]
+      },
+      "metricSources": {
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://feather.dev/technology"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.investegate.co.uk/announcement/rns/seed-innovations-limited--seed/investee-company-update-feather-robotics-inc-/9792430"
+          }
+        ]
+      }
     },
     {
       "name": "Syncere",
@@ -1670,7 +1253,52 @@
           "label": "Syncere — $11M pre-seed announcement, November 2026",
           "url": "https://syncere.com/newsroom/funding"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "source": "https://syncere.com/story"
+      },
+      "badge": "S",
+      "color": "#323f35",
+      "estimateReasons": {},
+      "estimateSources": {},
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Syncere — working Lume product / preorder page",
+            "url": "https://syncere.com/product"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Syncere — Batch 2 now shipping Spring 2027",
+            "url": "https://syncere.com/product"
+          },
+          {
+            "label": "Washington Post — 1,000+ orders are orders, not deployments",
+            "url": "https://www.washingtonpost.com/opinions/interactive/2026/06/08/this-ai-robot-promises-fold-your-laundry-would-you-buy-it/"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Syncere — current shipping schedule",
+            "url": "https://syncere.com/product"
+          }
+        ],
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://syncere.com/product"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Syncere — $11M pre-seed, November 2026",
+            "url": "https://syncere.com/newsroom/funding"
+          }
+        ]
+      }
     },
     {
       "name": "Mundane",
@@ -1718,7 +1346,34 @@
           "label": "Mundane — Palo Alto headquarters",
           "url": "https://www.linkedin.com/company/mundanebot"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "source": "https://mundane.co/"
+      },
+      "badge": "M",
+      "color": "#a78314",
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Mundane — working robot demonstrated at NECA 2026",
+            "url": "https://mundane.co/news/neca-2026"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Mundane — live demonstrations, no confirmed customer fleet count",
+            "url": "https://mundane.co/news/neca-2026"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Mundane — product and intended industry applications",
+            "url": "https://mundane.co/"
+          }
+        ]
+      }
     },
     {
       "name": "Dyna",
@@ -1758,7 +1413,57 @@
           "label": "Dyna deployments",
           "url": "https://www.dyna.co/research/scaling-customer-deployments"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Redwood City",
+        "region": "CA",
+        "source": "https://www.dyna.co/careers"
+      },
+      "badge": "D",
+      "color": "#45484d",
+      "estimateReasons": {},
+      "estimateSources": {
+        "robotsDeployed": [
+          {
+            "label": "Dyna — scaling customer deployments / Din Tai Fung rollout",
+            "url": "https://www.dyna.co/research/scaling-customer-deployments"
+          },
+          {
+            "label": "PR Newswire — Dyna 2.1 launch and customer deployments",
+            "url": "https://www.prnewswire.com/news-releases/dyna-robotics-launches-dyna-2-1-physical-agent-a-semi-humanoid-robot-that-completes-full-workflows-such-as-a-commercial-laundry-shift-302892411.html"
+          },
+          {
+            "label": "Dyna — Monster Laundry customer deployment",
+            "url": "https://www.dyna.co/news/monster-laundry"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Taku launch / deployment status",
+            "url": "https://www.dyna.co/dyna-2.1"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Dyna — generations of working robots",
+            "url": "https://www.dyna.co/research/scaling-customer-deployments"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Dyna — customer deployments across generations",
+            "url": "https://www.dyna.co/research/scaling-customer-deployments"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.caplight.com/company/dyna-robotics"
+          }
+        ]
+      }
     },
     {
       "name": "Flourish",
@@ -1792,7 +1497,42 @@
           "label": "Flourish 1 original product announcement",
           "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
+      },
+      "badge": "F",
+      "color": "#9faa62",
+      "estimateReasons": {},
+      "estimateSources": {},
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Flourish 1 launch / working product",
+            "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Flourish — deliveries begin December 2026",
+            "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Flourish — deliveries begin December 2026",
+            "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
+          }
+        ],
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://www.prnewswire.com/news-releases/flourish-robots-launches-flourish-1--a-3-555-home-robot-built-to-give-people-their-potential-back-302891638.html"
+          }
+        ]
+      }
     },
     {
       "name": "Bracket",
@@ -1833,7 +1573,40 @@
           "label": "Hack the North 2025 Bracket Bot project",
           "url": "https://devpost.com/software/jedi-clanker"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Francisco",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/bracket-bot"
+      },
+      "badge": "B",
+      "color": "#6f7c86",
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Bracket Bot hackathon — 40 teams, one robot each",
+            "url": "https://luma.com/cisohvoj"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Bracket Bot hackathon — 10 winning teams took robots home",
+            "url": "https://luma.com/cisohvoj"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Hack the North 2025 — Bracket Bot used externally",
+            "url": "https://devpost.com/software/jedi-clanker"
+          }
+        ],
+        "price": [
+          {
+            "label": "Bracket hackathon — $400 prize value, not retail price",
+            "url": "https://luma.com/cisohvoj"
+          }
+        ]
+      }
     },
     {
       "name": "Apptronik",
@@ -1894,7 +1667,40 @@
           "label": "Apptronik — reported valuation above $5.5B",
           "url": "https://apptronik.com/news-collection/humanoid-maker-apptronik-triples-valuation-to-over-5-5-billion-with-new-funding"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Austin",
+        "region": "TX",
+        "source": "https://www.builtinaustin.com/company/apptronik/offices"
+      },
+      "badge": "A",
+      "color": "#7a858f",
+      "estimateReasons": {
+        "robotsBuilt": [
+          {
+            "label": "Apptronik — operational fleets of Apollo 2",
+            "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Apptronik — Apollo 2 active at customer and partner sites",
+            "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Apptronik — customer-site Apollo 2 fleets confirmed June 30, 2026",
+            "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Apptronik — $935M+ Series A",
+            "url": "https://apptronik.com/news-collection/apptronik-closes-over-935-million-series-a"
+          }
+        ]
+      }
     },
     {
       "name": "Menlo Research",
@@ -1955,7 +1761,40 @@
           "label": "Menlo Research — official robot image and documentation",
           "url": "https://docs.menlo.ai/asimov/1/overview"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Singapore",
+        "region": "Singapore",
+        "source": "https://sg.linkedin.com/company/menloresearch"
+      },
+      "badge": "M",
+      "color": "#e46c21",
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Menlo Research — multiple Asimov robots",
+            "url": "https://menlo.ai/research/zero-shot-sim2real-asimov"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Menlo Research — shipping Asimov to customers",
+            "url": "https://menlo.ai/handbook/about"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "Menlo Asimov 1 — shipment timing",
+            "url": "https://www.humanoidrobots.systems/menlo/asimov"
+          }
+        ],
+        "price": [
+          {
+            "label": "Menlo Research — $20,000 Asimov 1 kit",
+            "url": "https://menlo.ai/order"
+          }
+        ]
+      }
     },
     {
       "name": "Boston Dynamics",
@@ -2008,7 +1847,14 @@
           "label": "Boston Dynamics — production Atlas launch",
           "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Waltham",
+        "region": "MA",
+        "source": "https://bostondynamics.com/news/boston-dynamics-expands-massachusetts-footprint-with-new-323000-square-foot-facility-in-waltham/"
+      },
+      "badge": "BD",
+      "color": "#315b78"
     },
     {
       "name": "Tesla",
@@ -2042,7 +1888,33 @@
           "label": "Tesla AI / Optimus",
           "url": "https://www.tesla.com/AI"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Austin",
+        "region": "TX",
+        "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
+      },
+      "badge": "T",
+      "color": "#e82127",
+      "estimateReasons": {
+        "robotsBuilt": "No publicly disclosed cumulative built total, so the old 3,000-unit speculative estimate has been removed."
+      },
+      "estimateSources": {
+        "robotsBuilt": [
+          {
+            "label": "Tesla Q2 filing — Optimus line installation",
+            "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf"
+          },
+          {
+            "label": "The Information — production ramp reporting",
+            "url": "https://www.theinformation.com/articles/teslas-optimus-hits-snags-hands-suppliers-scale-up-begins"
+          },
+          {
+            "label": "Electrek — summary of production-rate reporting",
+            "url": "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/"
+          }
+        ]
+      }
     },
     {
       "name": "Figure",
@@ -2086,7 +1958,57 @@
           "label": "Figure",
           "url": "https://www.figure.ai/"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "San Jose",
+        "region": "CA",
+        "source": "https://www.linkedin.com/company/figure-ai"
+      },
+      "badge": "F",
+      "color": "#4b5563",
+      "estimateReasons": {
+        "monthsSinceLaunch": "Figure 03 arrived at BMW Group Plant Spartanburg on June 30, 2026. About three months have elapsed to October 12, 2026; earlier Figure 02 deployments are excluded."
+      },
+      "estimateSources": {
+        "monthsSinceLaunch": [
+          {
+            "label": "Figure 03 arrives at BMW — Jun. 30, 2026",
+            "url": "https://www.figure.ai/news/f-03-at-bmw"
+          }
+        ]
+      },
+      "metricSources": {
+        "robotsBuilt": [
+          {
+            "label": "Figure — 350+ Figure 03 units by Apr. 29",
+            "url": "https://www.figure.ai/news/ramping-figure-03-production"
+          },
+          {
+            "label": "1,000th Figure 03 production milestone",
+            "url": "https://korthosrobotics.com/ecosystem/product/figure-03/operations"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Figure 03 at BMW — confirmed external site",
+            "url": "https://www.figure.ai/news/f-03-at-bmw"
+          },
+          {
+            "label": "Figure / Catalyst commercial deployment agreement",
+            "url": "https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Figure — $1B+ Series C and $39B valuation",
+            "url": "https://www.figure.ai/news/series-c"
+          },
+          {
+            "label": "Figure and Nscale strategic investment (amount not disclosed)",
+            "url": "https://www.figure.ai/news/figure-and-nscale-sign-strategic-partnership"
+          }
+        ]
+      }
     },
     {
       "name": "1X",
@@ -2121,7 +2043,52 @@
           "label": "1X — NEO factory / planned customer deliveries",
           "url": "https://www.1x.tech/discover/neo-factory"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Palo Alto",
+        "region": "CA",
+        "source": "https://www.1x.tech/discover/palo-alto-hq"
+      },
+      "badge": "1X",
+      "color": "#5b8cff",
+      "estimateReasons": {},
+      "estimateSources": {},
+      "metricSources": {
+        "robotsDeployed": [
+          {
+            "label": "1X — NEO Beta home R&D deployment",
+            "url": "https://www.1x.tech/discover/announcement-1x-unveils-neo-beta-a-humanoid-robot-for-the-home"
+          },
+          {
+            "label": "1X — NEO factory / planned customer deliveries",
+            "url": "https://www.1x.tech/discover/neo-factory"
+          }
+        ],
+        "robotsBuilt": [
+          {
+            "label": "1X NEO factory / production status",
+            "url": "https://www.1x.tech/discover/neo-factory"
+          }
+        ],
+        "monthsSinceLaunch": [
+          {
+            "label": "1X NEO rollout timeline",
+            "url": "https://www.1x.tech/about"
+          }
+        ],
+        "price": [
+          {
+            "label": "Price source",
+            "url": "https://www.1x.tech/order"
+          }
+        ],
+        "funding": [
+          {
+            "label": "Funding source",
+            "url": "https://www.altis.vc/research/company/1x"
+          }
+        ]
+      }
     },
     {
       "name": "Lucen",
@@ -2160,7 +2127,28 @@
           "label": "Lucen — current shipping schedule",
           "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
         }
-      ]
+      ],
+      "headquarters": {
+        "city": "Unverified",
+        "region": "",
+        "source": "https://www.lucenrobotics.com/"
+      },
+      "badge": "L",
+      "color": "#697e98",
+      "metricSources": {
+        "price": [
+          {
+            "label": "All-in-One advertised price",
+            "url": "https://www.lucenrobotics.com/buy?product=all-in-one"
+          }
+        ],
+        "robotsDeployed": [
+          {
+            "label": "Shipping schedule",
+            "url": "https://www.lucenrobotics.com/buy?build=all-in-one"
+          }
+        ]
+      }
     }
   ]
 }

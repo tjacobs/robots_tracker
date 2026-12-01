@@ -15,7 +15,7 @@ const metricDescriptions={
   "location":"Headquarters city for each robotics company. Select a robot to view the source."
 };
 
-let headquarters,companyBadges,companyColors,estimateReasons,estimateSources,metricSources,companies;
+let companies;
 
 const today=new Date();
 
@@ -73,10 +73,10 @@ function detailNoteFor(c,key){
   return notes.join(" · ");
 }
 function evidenceFor(c,key){
-  const reason=c.estimate?.[key]?(estimateReasons[c.name]?.[key]||""):"";
+  const reason=c.estimate?.[key]?(c.estimateReasons?.[key]||""):"";
   const links=[
-    ...(c.estimate?.[key]?(estimateSources[c.name]?.[key]||[]):[]),
-    ...(metricSources[c.name]?.[key]||[])
+    ...(c.estimate?.[key]?(c.estimateSources?.[key]||[]):[]),
+    ...(c.metricSources?.[key]||[])
   ].filter((link,i,arr)=>arr.findIndex(x=>x.url===link.url)===i);
   if(!links.length&&!reason)return"";
   return '<div class="estimate-basis">'+
@@ -142,10 +142,10 @@ function render(animateFrom=null){
     const count=rows.length;
     const header='<div class="group-label">'+group+'</div>';
     const cards=rows.map(c=>{
-      const color=companyColors[c.name]||"#d9dee3";
+      const color=c.color||"#d9dee3";
       const chartImage=c.image?'<div class="product-strip"><img class="chart-product-image" src="'+c.image+'" alt="" loading="lazy" data-fallback="'+(c.imageFallback||"")+'" onerror="handleImageError(this)"></div>':"";
       if(locationMode){
-        const hq=headquarters[c.name];
+        const hq=c.headquarters;
         const place=hq?.city||"Unverified";
         const region=hq?.region||"Headquarters not confirmed";
         return '<button class="company location-company" data-company="'+c.name+'" style="--company-color:'+color+'"><div class="location-panel"><span class="location-pin" aria-hidden="true">📍</span><span class="location-city">'+place+'</span><span class="location-region">'+region+'</span></div><div class="company-brand"><div class="company-name">'+(c.shortName||c.name)+'</div>'+(c.latestUpdate?'<span class="company-update">UPDATED</span>':"")+'<div class="product-name">'+(c.product||"&nbsp;")+'</div></div>'+chartImage+'</button>';
@@ -173,8 +173,8 @@ function render(animateFrom=null){
 }
 function renderDrawer(){
   if(!selected){drawerRoot.innerHTML="";return}
-  const color=companyColors[selected.name]||"#d9dee3";
-  const hq=headquarters[selected.name];
+  const color=selected.color||"#d9dee3";
+  const hq=selected.headquarters;
   drawerRoot.innerHTML=`<div class="backdrop"></div><aside class="drawer" style="--company-color:${color}"><button class="drawer-close">×</button><div class="drawer-kicker">${selected.group}</div><h2>${selected.name}</h2><p class="drawer-product">${selected.product||"Product not yet recorded"}</p>${selected.latestUpdate?`<div class="latest-update"><strong>UPDATED NOV 30, 2026</strong><p>${selected.latestUpdate.summary}</p><a href="${selected.latestUpdate.url}" target="_blank" rel="noreferrer">Source ↗</a></div>`:""}${selected.image?`<div class="drawer-product-image" style="--image-fit:${selected.imageFit||"cover"}"><img src="${selected.image}" alt="${selected.name} ${selected.product||"robot"}" loading="lazy" data-fallback="${selected.imageFallback||""}" onerror="handleImageError(this)"></div>`:""}${selected.productUrl?`<a class="product-link" href="${selected.productUrl}" target="_blank" rel="noreferrer">View product page <span>↗</span></a>`:""}${selected.additionalProducts?.length?`<div class="additional-products"><div class="source-title">ADDITIONAL PRODUCTS</div>${selected.additionalProducts.map(p=>`<div class="additional-product"><a href="${p.url}" target="_blank" rel="noreferrer">${p.name} ↗</a><strong>${p.price}</strong><small>${p.availability}</small></div>`).join("")}</div>`:""}<div class="detail-grid"><div class="detail-row"><span>HEADQUARTERS</span><strong>${hq?`${hq.city}, ${hq.region}`:"Not verified"}</strong><small>${hq?.source?`<a href="${hq.source}" target="_blank" rel="noreferrer">Headquarters source ↗</a>`:"No reliable headquarters source yet"}</small></div>${metrics.map(m=>`<div class="detail-row"><span>${m.label}</span><strong>${labelFor(selected,m.key)||"Not disclosed"}${changeBadgeFor(selected,m.key)}</strong><small>${detailNoteFor(selected,m.key)}${evidenceFor(selected,m.key)}</small></div>`).join("")}</div><div class="source-block"><div class="source-title">SOURCES</div>${selected.sources?.length?selected.sources.map(s=>`<a href="${s.url}" target="_blank" rel="noreferrer">${s.label}<span>↗</span></a>`).join(""):'<div class="no-source">No verified public source added yet.</div>'}</div></aside>`;
   document.querySelector(".drawer-close").onclick=closeDrawer;
   document.querySelector(".backdrop").onclick=closeDrawer;
@@ -185,7 +185,7 @@ async function init(){
     const response=await fetch("./robots.json",{cache:"no-cache"});
     if(!response.ok)throw new Error("HTTP "+response.status);
     const data=await response.json();
-    ({headquarters,companyBadges,companyColors,estimateReasons,estimateSources,metricSources,companies}=data);
+    ({companies}=data);
     if(!Array.isArray(companies))throw new Error("Invalid tracker data");
     document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
       const snap=snapshotBarHeights();
