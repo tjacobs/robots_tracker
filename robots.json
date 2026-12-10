@@ -104,8 +104,8 @@
       "group": "HOME SEMI-HUMANOIDS",
       "product": "Memo",
       "robotsBuilt": 24,
-      "robotsDeployed": 0,
-      "monthsSinceLaunch": 0,
+      "robotsDeployed": null,
+      "monthsSinceLaunch": null,
       "price": null,
       "funding": 200000000,
       "valuation": 1150000000,
@@ -115,8 +115,8 @@
       },
       "metricNotes": {
         "robotsBuilt": "Sunday’s November 2025 launch said it had built “dozens of prototypes.” 24+ is the literal minimum implied by dozens; no newer exact build count is public.",
-        "robotsDeployed": "Sunday advertises a late-2026 Founding Family beta, but as of November 15 no specific customer-home installation is independently confirmed. The tracker counts 0 confirmed external deployments.",
-        "monthsSinceLaunch": "0 until a public customer-home beta deployment is confirmed."
+        "robotsDeployed": "Sunday reports that Memo was placed in 20 homes during its fall 2026 Founding Family beta. Participants confirmed home placements, some temporary. The number of distinct robots and the number still deployed were not disclosed. The 20 homes are not a robot or sales count.",
+        "monthsSinceLaunch": "Home beta deployments began in fall 2026; the exact first placement month was not disclosed. December 3 is the report date, not the launch date."
       },
       "sources": [
         {
@@ -146,14 +146,22 @@
         ],
         "robotsDeployed": [
           {
-            "label": "Sunday — beta deployment starts late 2026",
-            "url": "https://www.sunday.ai/blog/series-b"
+            "label": "Sunday — December 3 fall beta report (20 homes)",
+            "url": "https://www.sunday.ai/blog/beta"
+          },
+          {
+            "label": "Sarah Chieng — firsthand household beta account",
+            "url": "https://zamantika.com/en/MilksandMatcha/status/2128573388902048194"
+          },
+          {
+            "label": "Asher Spector and other beta participants — firsthand home accounts",
+            "url": "https://www.teapawt.org/sundayrobotics"
           }
         ],
         "monthsSinceLaunch": [
           {
-            "label": "Sunday — beta launching late 2026",
-            "url": "https://www.sunday.ai/"
+            "label": "Sunday — December 3 fall beta report (20 homes)",
+            "url": "https://www.sunday.ai/blog/beta"
           }
         ],
         "funding": [
